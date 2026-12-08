@@ -239,36 +239,82 @@ const translations = {
   "es": {
     "headerSub": "Política de Privacidad",
     "title": "Política de Privacidad",
-    "updated": "Última actualización: julio de 2026",
+    "updated": "Última actualización: diciembre de 2026",
     "footer": "© 2026 GymQuest · Jonatan Ortega González · España",
     "contactLabel": "¿Tienes alguna duda?",
-    "intro": "GymQuest es un juego de fitness RPG con ejercicios de peso corporal que funciona de forma <strong>100% local</strong> en tu dispositivo. No recopilamos, transmitimos ni almacenamos tus datos en servidores.",
+    "intro": "GymQuest es un juego de fitness RPG con ejercicios de peso corporal. Tu progreso de entrenamiento se guarda <strong>únicamente en tu dispositivo</strong>: no hay cuentas ni servidores propios. La versión gratuita muestra anuncios de <strong>Google AdMob</strong>; la suscripción opcional <strong>GymQuest Pro</strong> los quita.",
     "sections": [
       {
         "title": "Datos que recopilamos",
-        "type": "none",
-        "noneLabel": "Ninguno",
-        "body": "La app no requiere registro ni cuenta y no necesita conexión a internet para funcionar. Todo tu progreso — nivel, experiencia, atributos, entrenamientos completados, récords personales, rachas, logros, calendario de actividad y ajustes — se almacena <strong>únicamente en tu dispositivo</strong>.",
-        "note": "Si exportas tu progreso, el archivo se guarda donde tú decidas y solo se comparte si tú lo compartes."
+        "type": "simple",
+        "body": "La app no requiere registro ni cuenta. Todo tu progreso — nivel, experiencia, atributos, entrenamientos, récords, rachas, logros, retos semanales, ajustes de dificultad, calendario de actividad y preferencias — se almacena <strong>únicamente en tu dispositivo</strong> y nunca se envía a nosotros ni a terceros. Nosotros no recopilamos datos personales. Los únicos datos que salen del dispositivo son los que tratan Google AdMob (anuncios) y RevenueCat (suscripción), explicados a continuación.</p><p style=\"color:#888;font-size:13px\">ℹ️ Si exportas tu progreso, se copia como texto al portapapeles: solo sale del dispositivo si tú lo pegas o lo envías. Las tarjetas para compartir se generan en tu dispositivo y solo van a donde tú las envíes."
+      },
+      {
+        "title": "Anuncios (Google AdMob)",
+        "type": "simple",
+        "body": "Si no eres Pro, la app muestra anuncios de Google AdMob: un banner en la Biblioteca y en Logros, un anuncio a pantalla completa de vez en cuando al terminar una sesión (nunca durante el entrenamiento) y anuncios con recompensa que solo ves si tú lo eliges. Para servirlos, Google puede recibir el <strong>identificador de publicidad</strong> del dispositivo, la dirección IP, el modelo y sistema operativo, el idioma y datos de interacción con los anuncios.<ul><li>En el Espacio Económico Europeo, Reino Unido y Suiza, antes de pedir anuncios la app muestra el formulario de consentimiento de Google, donde decides si aceptas anuncios personalizados. Puedes cambiarlo en <strong>Ajustes → Privacidad de los anuncios</strong>.</li><li>En iOS, la app te pregunta (App Tracking Transparency) si permites el seguimiento. Si lo rechazas, los anuncios no usan el identificador de publicidad.</li><li>En Android puedes restablecer o eliminar tu ID de publicidad en los ajustes del sistema.</li><li><strong>Nunca</strong> se envía a AdMob tu progreso, tus entrenamientos ni tu nombre de héroe.</li></ul>Más información: <a href=\"https://policies.google.com/technologies/ads\">policies.google.com/technologies/ads</a>"
+      },
+      {
+        "title": "Suscripción GymQuest Pro",
+        "type": "simple",
+        "body": "La suscripción es opcional. El pago lo cobra <strong>Apple (App Store)</strong> o <strong>Google (Google Play)</strong>; nunca vemos tu tarjeta. Usamos <strong>RevenueCat</strong> para comprobar si tienes Pro: recibe un identificador anónimo generado por la app y los justificantes de compra de la tienda, sin tu nombre, email ni datos de entrenamiento. Con Pro activo no se muestran anuncios ni se piden al SDK de anuncios. Más información: <a href=\"https://www.revenuecat.com/privacy\">revenuecat.com/privacy</a>"
       },
       {
         "title": "Permisos que utiliza la app",
         "type": "permissions",
         "permissions": [
-          { "icon": "🔔", "name": "Notificaciones / alarmas exactas", "desc": "Para enviarte los recordatorios de entrenamiento en los días y hora que elijas, y el aviso opcional cuando tu racha corre peligro." },
-          { "icon": "💾", "name": "Almacenamiento", "desc": "Para crear o leer los archivos de progreso que tú exportes o importes." }
+          {
+            "icon": "🌐",
+            "name": "Internet",
+            "desc": "Solo para cargar anuncios y comprobar la suscripción. El entrenamiento funciona sin conexión."
+          },
+          {
+            "icon": "🔔",
+            "name": "Notificaciones y alarmas exactas",
+            "desc": "Para enviarte los recordatorios de entrenamiento en los días y hora que elijas, y el aviso opcional cuando tu racha corre peligro. Las alarmas exactas solo se usan en Android."
+          },
+          {
+            "icon": "🔄",
+            "name": "Inicio del dispositivo (Android)",
+            "desc": "Para volver a programar tus recordatorios después de reiniciar el móvil."
+          },
+          {
+            "icon": "🔋",
+            "name": "Optimización de batería (Android, opcional)",
+            "desc": "La app puede pedirte que la excluyas del ahorro de batería para que los recordatorios lleguen a su hora. Puedes rechazarlo."
+          },
+          {
+            "icon": "📳",
+            "name": "Vibración",
+            "desc": "Respuesta háptica durante el entrenamiento. Puedes desactivarla en Ajustes."
+          },
+          {
+            "icon": "🖼️",
+            "name": "Guardar en Fotos (iOS, solo si lo pides)",
+            "desc": "Únicamente cuando eliges «Guardar imagen» al compartir una tarjeta de progreso. La app no lee tu galería."
+          },
+          {
+            "icon": "🎯",
+            "name": "Seguimiento (iOS, opcional)",
+            "desc": "La app te pregunta si permites usar el identificador de publicidad para anuncios personalizados. Puedes rechazarlo sin perder ninguna función."
+          }
         ],
-        "noTrack": "No se utiliza ningún identificador publicitario ni herramienta de analítica o seguimiento. No hay anuncios ni compras dentro de la app. No compartimos datos con terceros porque no los recopilamos."
+        "noTrack": "No usamos herramientas de analítica ni vendemos datos. Tu progreso de entrenamiento nunca se comparte con terceros."
+      },
+      {
+        "title": "Base legal y terceros",
+        "type": "simple",
+        "body": "Tratamos los datos de anuncios personalizados con <strong>tu consentimiento</strong> (art. 6.1.a RGPD), que puedes retirar cuando quieras, y los de la suscripción para <strong>ejecutar el contrato</strong> de compra (art. 6.1.b). Proveedores: <strong>Google Ireland Ltd.</strong> (AdMob) y <strong>RevenueCat, Inc.</strong> (estado de la suscripción), que pueden tratar datos fuera de la UE con las garantías del RGPD."
       },
       {
         "title": "Menores",
         "type": "simple",
-        "body": "La app no recopila datos de ningún usuario, incluidos menores de edad."
+        "body": "La app es apta para todos los públicos. Los anuncios se limitan a contenido apto para todos (clasificación máxima PG) y no recopilamos a sabiendas datos de menores."
       },
       {
         "title": "Eliminación de tus datos",
         "type": "simple",
-        "body": "Como toda la información se guarda únicamente en tu dispositivo, puedes eliminarla borrando los datos de la app o desinstalándola. No hay nada que borrar en servidores porque nunca sale nada del dispositivo."
+        "body": "Tu progreso se guarda solo en tu dispositivo: puedes borrarlo en Ajustes → Reiniciar progreso, borrando los datos de la app o desinstalándola. Para los anuncios, puedes retirar el consentimiento en Ajustes → Privacidad de los anuncios y restablecer tu ID de publicidad en los ajustes del móvil. Para que RevenueCat borre los datos de compra asociados a tu identificador anónimo, escríbenos al email de contacto."
       },
       {
         "title": "Cambios en esta política",
@@ -280,36 +326,82 @@ const translations = {
   "en": {
     "headerSub": "Privacy Policy",
     "title": "Privacy Policy",
-    "updated": "Last updated: July 2026",
+    "updated": "Last updated: December 2026",
     "footer": "© 2026 GymQuest · Jonatan Ortega González · Spain",
     "contactLabel": "Do you have any questions?",
-    "intro": "GymQuest is a fitness RPG game with bodyweight exercises that works <strong>100% locally</strong> on your device. We do not collect, transmit or store your data on any server.",
+    "intro": "GymQuest is a fitness RPG built on bodyweight exercises. Your training progress is stored <strong>only on your device</strong>: there are no accounts and no servers of our own. The free version shows ads from <strong>Google AdMob</strong>; the optional <strong>GymQuest Pro</strong> subscription removes them.",
     "sections": [
       {
         "title": "Data we collect",
-        "type": "none",
-        "noneLabel": "None",
-        "body": "The app does not require registration or an account and does not need an internet connection to work. All your progress — level, experience, attributes, completed workouts, personal records, streaks, achievements, activity calendar and settings — is stored <strong>only on your device</strong>.",
-        "note": "If you export your progress, the file is saved wherever you choose and is only shared if you share it."
+        "type": "simple",
+        "body": "The app needs no sign-up or account. All your progress — level, XP, attributes, workouts, records, streaks, achievements, weekly challenges, difficulty adjustments, activity calendar and preferences — is stored <strong>only on your device</strong> and is never sent to us or to third parties. We do not collect personal data. The only data that leaves your device is handled by Google AdMob (ads) and RevenueCat (subscription), as explained below.</p><p style=\"color:#888;font-size:13px\">ℹ️ If you export your progress, it is copied as text to your clipboard: it only leaves your device if you paste or send it somewhere. Share cards are created on your device and only go where you send them."
+      },
+      {
+        "title": "Ads (Google AdMob)",
+        "type": "simple",
+        "body": "If you are not Pro, the app shows Google AdMob ads: a banner in the Library and Achievements, an occasional full-screen ad after finishing a session (never during a workout) and rewarded ads that you only see if you choose to. To serve them, Google may receive the device <strong>advertising identifier</strong>, IP address, device model and OS, language and ad interaction data.<ul><li>In the European Economic Area, the UK and Switzerland, before requesting ads the app shows Google's consent form, where you choose whether to allow personalised ads. You can change this in <strong>Settings → Ad privacy settings</strong>.</li><li>On iOS, the app asks (App Tracking Transparency) whether you allow tracking. If you decline, ads do not use the advertising identifier.</li><li>On Android you can reset or delete your advertising ID in the system settings.</li><li>Your progress, workouts and hero name are <strong>never</strong> sent to AdMob.</li></ul>More information: <a href=\"https://policies.google.com/technologies/ads\">policies.google.com/technologies/ads</a>"
+      },
+      {
+        "title": "GymQuest Pro subscription",
+        "type": "simple",
+        "body": "The subscription is optional. Payment is taken by <strong>Apple (App Store)</strong> or <strong>Google (Google Play)</strong>; we never see your card. We use <strong>RevenueCat</strong> to check whether you have Pro: it receives an anonymous identifier generated by the app and the store purchase receipts, without your name, email or training data. With Pro active, no ads are shown or requested. More information: <a href=\"https://www.revenuecat.com/privacy\">revenuecat.com/privacy</a>"
       },
       {
         "title": "Permissions the app uses",
         "type": "permissions",
         "permissions": [
-          { "icon": "🔔", "name": "Notifications / exact alarms", "desc": "To send you workout reminders on the days and time you choose, and the optional alert when your streak is at risk." },
-          { "icon": "💾", "name": "Storage", "desc": "To create or read the progress files you export or import." }
+          {
+            "icon": "🌐",
+            "name": "Internet",
+            "desc": "Only to load ads and check the subscription. Training works offline."
+          },
+          {
+            "icon": "🔔",
+            "name": "Notifications and exact alarms",
+            "desc": "To send you workout reminders on the days and time you choose, and the optional alert when your streak is at risk. Exact alarms are only used on Android."
+          },
+          {
+            "icon": "🔄",
+            "name": "Device startup (Android)",
+            "desc": "To reschedule your reminders after your phone restarts."
+          },
+          {
+            "icon": "🔋",
+            "name": "Battery optimization (Android, optional)",
+            "desc": "The app may ask you to exclude it from battery saving so reminders arrive on time. You can decline."
+          },
+          {
+            "icon": "📳",
+            "name": "Vibration",
+            "desc": "Haptic feedback during workouts. You can turn it off in Settings."
+          },
+          {
+            "icon": "🖼️",
+            "name": "Save to Photos (iOS, only on request)",
+            "desc": "Only when you choose \"Save Image\" while sharing a progress card. The app never reads your photo library."
+          },
+          {
+            "icon": "🎯",
+            "name": "Tracking (iOS, optional)",
+            "desc": "The app asks whether you allow the advertising identifier to be used for personalised ads. You can decline without losing any feature."
+          }
         ],
-        "noTrack": "No advertising identifiers or analytics and tracking tools are used. There are no ads or in-app purchases. We do not share data with third parties because we do not collect it."
+        "noTrack": "We use no analytics tools and we do not sell data. Your training progress is never shared with third parties."
+      },
+      {
+        "title": "Legal basis and third parties",
+        "type": "simple",
+        "body": "We process personalised ad data based on <strong>your consent</strong> (Art. 6(1)(a) GDPR), which you can withdraw at any time, and subscription data to <strong>perform the purchase contract</strong> (Art. 6(1)(b)). Providers: <strong>Google Ireland Ltd.</strong> (AdMob) and <strong>RevenueCat, Inc.</strong> (subscription status), which may process data outside the EU with GDPR safeguards."
       },
       {
         "title": "Minors",
         "type": "simple",
-        "body": "The app does not collect data from any user, including minors."
+        "body": "The app is suitable for all ages. Ads are limited to content suitable for everyone (maximum rating PG) and we do not knowingly collect data from children."
       },
       {
         "title": "Deleting your data",
         "type": "simple",
-        "body": "Since all information is stored only on your device, you can delete it by clearing the app's data or uninstalling it. There is nothing to delete on servers because nothing ever leaves the device."
+        "body": "Your progress is stored only on your device: delete it in Settings → Reset progress, by clearing the app data or by uninstalling. For ads, you can withdraw consent in Settings → Ad privacy settings and reset your advertising ID in your phone settings. To have RevenueCat delete purchase data linked to your anonymous identifier, email us at the contact address."
       },
       {
         "title": "Changes to this policy",
@@ -321,36 +413,82 @@ const translations = {
   "de": {
     "headerSub": "Datenschutzrichtlinie",
     "title": "Datenschutzrichtlinie",
-    "updated": "Letzte Aktualisierung: Juli 2026",
+    "updated": "Zuletzt aktualisiert: Dezember 2026",
     "footer": "© 2026 GymQuest · Jonatan Ortega González · Spanien",
     "contactLabel": "Hast du Fragen?",
-    "intro": "GymQuest ist ein Fitness-RPG-Spiel mit Körpergewichtsübungen, das <strong>100% lokal</strong> auf deinem Gerät funktioniert. Wir erfassen, übertragen oder speichern deine Daten nicht auf Servern.",
+    "intro": "GymQuest ist ein Fitness-RPG mit Eigengewichtsübungen. Dein Trainingsfortschritt wird <strong>nur auf deinem Gerät</strong> gespeichert: keine Konten, keine eigenen Server. Die kostenlose Version zeigt Werbung von <strong>Google AdMob</strong>; das optionale Abo <strong>GymQuest Pro</strong> entfernt sie.",
     "sections": [
       {
-        "title": "Erfasste Daten",
-        "type": "none",
-        "noneLabel": "Keine",
-        "body": "Die App erfordert keine Registrierung oder ein Konto und benötigt keine Internetverbindung. Dein gesamter Fortschritt — Level, Erfahrung, Attribute, abgeschlossene Trainings, persönliche Rekorde, Serien, Erfolge, Aktivitätskalender und Einstellungen — wird <strong>ausschließlich auf deinem Gerät</strong> gespeichert.",
-        "note": "Wenn du deinen Fortschritt exportierst, wird die Datei dort gespeichert, wo du es entscheidest, und nur geteilt, wenn du sie teilst."
+        "title": "Welche Daten wir erheben",
+        "type": "simple",
+        "body": "Die App braucht keine Registrierung und kein Konto. Dein gesamter Fortschritt — Level, Erfahrung, Attribute, Trainings, Rekorde, Serien, Erfolge, Wochenherausforderungen, Schwierigkeitsanpassungen, Aktivitätskalender und Einstellungen — wird <strong>nur auf deinem Gerät</strong> gespeichert und nie an uns oder Dritte gesendet. Wir erheben keine personenbezogenen Daten. Die einzigen Daten, die dein Gerät verlassen, verarbeiten Google AdMob (Werbung) und RevenueCat (Abo), wie unten erklärt.</p><p style=\"color:#888;font-size:13px\">ℹ️ Wenn du deinen Fortschritt exportierst, wird er als Text in die Zwischenablage kopiert: Er verlässt dein Gerät nur, wenn du ihn einfügst oder versendest. Teilkarten werden auf deinem Gerät erstellt und gehen nur dorthin, wohin du sie schickst."
+      },
+      {
+        "title": "Werbung (Google AdMob)",
+        "type": "simple",
+        "body": "Ohne Pro zeigt die App Werbung von Google AdMob: ein Banner in der Bibliothek und bei den Erfolgen, gelegentlich eine Vollbildanzeige nach dem Ende einer Einheit (nie während des Trainings) und Anzeigen mit Belohnung, die du nur siehst, wenn du es willst. Dafür kann Google die <strong>Werbe-ID</strong> des Geräts, die IP-Adresse, Gerätemodell und Betriebssystem, Sprache und Interaktionsdaten mit Anzeigen erhalten.<ul><li>Im Europäischen Wirtschaftsraum, im Vereinigten Königreich und in der Schweiz zeigt die App vor dem Laden von Werbung das Einwilligungsformular von Google, in dem du über personalisierte Werbung entscheidest. Ändern kannst du das unter <strong>Einstellungen → Werbe-Datenschutz</strong>.</li><li>Unter iOS fragt die App (App Tracking Transparency), ob du Tracking erlaubst. Lehnst du ab, nutzen die Anzeigen die Werbe-ID nicht.</li><li>Unter Android kannst du deine Werbe-ID in den Systemeinstellungen zurücksetzen oder löschen.</li><li>Dein Fortschritt, deine Trainings und dein Heldenname werden <strong>nie</strong> an AdMob gesendet.</li></ul>Mehr Informationen: <a href=\"https://policies.google.com/technologies/ads\">policies.google.com/technologies/ads</a>"
+      },
+      {
+        "title": "Abo GymQuest Pro",
+        "type": "simple",
+        "body": "Das Abo ist optional. Die Zahlung wickelt <strong>Apple (App Store)</strong> oder <strong>Google (Google Play)</strong> ab; wir sehen deine Karte nie. Wir nutzen <strong>RevenueCat</strong>, um zu prüfen, ob du Pro hast: Es erhält eine anonyme, von der App erzeugte Kennung und die Kaufbelege des Stores, ohne Name, E-Mail oder Trainingsdaten. Mit aktivem Pro wird keine Werbung angezeigt oder angefordert. Mehr Informationen: <a href=\"https://www.revenuecat.com/privacy\">revenuecat.com/privacy</a>"
       },
       {
         "title": "Von der App verwendete Berechtigungen",
         "type": "permissions",
         "permissions": [
-          { "icon": "🔔", "name": "Benachrichtigungen / genaue Alarme", "desc": "Um dir Trainingserinnerungen an den von dir gewählten Tagen und Uhrzeiten zu senden, sowie die optionale Warnung, wenn deine Serie in Gefahr ist." },
-          { "icon": "💾", "name": "Speicher", "desc": "Um die von dir exportierten oder importierten Fortschrittsdateien zu erstellen oder zu lesen." }
+          {
+            "icon": "🌐",
+            "name": "Internet",
+            "desc": "Nur zum Laden von Werbung und zur Prüfung des Abos. Das Training funktioniert offline."
+          },
+          {
+            "icon": "🔔",
+            "name": "Benachrichtigungen und genaue Alarme",
+            "desc": "Um dir Trainingserinnerungen an den von dir gewählten Tagen und Uhrzeiten zu senden, sowie die optionale Warnung, wenn deine Serie in Gefahr ist. Genaue Alarme werden nur unter Android verwendet."
+          },
+          {
+            "icon": "🔄",
+            "name": "Gerätestart (Android)",
+            "desc": "Um deine Erinnerungen nach einem Neustart des Handys neu zu planen."
+          },
+          {
+            "icon": "🔋",
+            "name": "Akku-Optimierung (Android, optional)",
+            "desc": "Die App kann dich bitten, sie vom Energiesparen auszunehmen, damit Erinnerungen pünktlich ankommen. Du kannst ablehnen."
+          },
+          {
+            "icon": "📳",
+            "name": "Vibration",
+            "desc": "Haptisches Feedback beim Training. Du kannst es in den Einstellungen deaktivieren."
+          },
+          {
+            "icon": "🖼️",
+            "name": "In Fotos speichern (iOS, nur auf Wunsch)",
+            "desc": "Nur wenn du beim Teilen einer Fortschrittskarte „Bild sichern“ wählst. Die App liest deine Mediathek nie."
+          },
+          {
+            "icon": "🎯",
+            "name": "Tracking (iOS, optional)",
+            "desc": "Die App fragt, ob die Werbe-ID für personalisierte Werbung genutzt werden darf. Du kannst ablehnen, ohne eine Funktion zu verlieren."
+          }
         ],
-        "noTrack": "Es werden keine Werbekennungen oder Analyse- und Tracking-Tools verwendet. Es gibt keine Werbung und keine In-App-Käufe. Wir teilen keine Daten mit Dritten, da wir keine erfassen."
+        "noTrack": "Wir nutzen keine Analyse-Tools und verkaufen keine Daten. Dein Trainingsfortschritt wird nie mit Dritten geteilt."
+      },
+      {
+        "title": "Rechtsgrundlage und Dritte",
+        "type": "simple",
+        "body": "Daten für personalisierte Werbung verarbeiten wir mit <strong>deiner Einwilligung</strong> (Art. 6 Abs. 1 lit. a DSGVO), die du jederzeit widerrufen kannst, Abodaten zur <strong>Erfüllung des Kaufvertrags</strong> (Art. 6 Abs. 1 lit. b). Anbieter: <strong>Google Ireland Ltd.</strong> (AdMob) und <strong>RevenueCat, Inc.</strong> (Abostatus), die Daten mit DSGVO-Garantien auch außerhalb der EU verarbeiten können."
       },
       {
         "title": "Minderjährige",
         "type": "simple",
-        "body": "Die App erfasst keine Daten von Nutzern, einschließlich Minderjähriger."
+        "body": "Die App ist für alle Altersgruppen geeignet. Werbung ist auf Inhalte für alle beschränkt (höchstens Einstufung PG), und wir erheben wissentlich keine Daten von Kindern."
       },
       {
         "title": "Löschen deiner Daten",
         "type": "simple",
-        "body": "Da alle Informationen ausschließlich auf deinem Gerät gespeichert werden, kannst du sie löschen, indem du die App-Daten löschst oder die App deinstallierst. Auf Servern gibt es nichts zu löschen, da das Gerät nie etwas verlässt."
+        "body": "Dein Fortschritt liegt nur auf deinem Gerät: Lösche ihn unter Einstellungen → Fortschritt zurücksetzen, durch Löschen der App-Daten oder durch Deinstallation. Für Werbung kannst du die Einwilligung unter Einstellungen → Werbe-Datenschutz widerrufen und deine Werbe-ID in den Geräteeinstellungen zurücksetzen. Damit RevenueCat die mit deiner anonymen Kennung verknüpften Kaufdaten löscht, schreib uns an die Kontaktadresse."
       },
       {
         "title": "Änderungen dieser Richtlinie",
@@ -362,41 +500,435 @@ const translations = {
   "zh": {
     "headerSub": "隐私政策",
     "title": "隐私政策",
-    "updated": "最后更新：2026年7月",
+    "updated": "最后更新：2026 年 12 月",
     "footer": "© 2026 GymQuest · Jonatan Ortega González · 西班牙",
     "contactLabel": "有任何疑问？",
-    "intro": "GymQuest是一款自重训练健身RPG游戏，<strong>100%在本地</strong>运行于您的设备上。我们不会在服务器上收集、传输或存储您的数据。",
+    "intro": "GymQuest 是一款基于自重训练的健身 RPG。你的训练进度<strong>只保存在你的设备上</strong>：没有账户，也没有我们自己的服务器。免费版显示 <strong>Google AdMob</strong> 广告；可选的 <strong>GymQuest Pro</strong> 订阅会去除广告。",
     "sections": [
       {
         "title": "我们收集的数据",
-        "type": "none",
-        "noneLabel": "无",
-        "body": "该应用无需注册或账户，无需互联网连接即可运行。您的所有进度——等级、经验、属性、已完成的训练、个人记录、连续天数、成就、活动日历和设置——<strong>仅存储在您的设备上</strong>。",
-        "note": "如果您导出进度，文件将保存在您选择的位置，只有您主动分享时才会被共享。"
+        "type": "simple",
+        "body": "本应用无需注册或账户。你的全部进度——等级、经验值、属性、训练、记录、连胜、成就、每周挑战、难度调整、活动日历和偏好设置——<strong>只保存在你的设备上</strong>，绝不会发送给我们或第三方。我们不收集个人数据。离开设备的数据仅由 Google AdMob（广告）和 RevenueCat（订阅）处理，详见下文。</p><p style=\"color:#888;font-size:13px\">ℹ️ 导出进度时，进度会以文本形式复制到剪贴板：只有你粘贴或发送时才会离开设备。分享卡片在你的设备上生成，只会发送到你选择的地方。"
+      },
+      {
+        "title": "广告（Google AdMob）",
+        "type": "simple",
+        "body": "如果你不是 Pro，应用会显示 Google AdMob 广告：动作库和成就页面中的横幅、训练结束后偶尔出现的全屏广告（训练过程中绝不出现），以及只有你主动选择才会观看的激励广告。为投放广告，Google 可能会收到设备的<strong>广告标识符</strong>、IP 地址、设备型号和操作系统、语言以及广告互动数据。<ul><li>在欧洲经济区、英国和瑞士，应用在请求广告前会显示 Google 的同意表单，由你决定是否接受个性化广告。你可以在<strong>设置 → 广告隐私设置</strong>中更改。</li><li>在 iOS 上，应用会通过\"应用跟踪透明度\"询问你是否允许跟踪。如果拒绝，广告不会使用广告标识符。</li><li>在 Android 上，你可以在系统设置中重置或删除广告 ID。</li><li>你的进度、训练和英雄名称<strong>绝不会</strong>发送给 AdMob。</li></ul>更多信息：<a href=\"https://policies.google.com/technologies/ads\">policies.google.com/technologies/ads</a>"
+      },
+      {
+        "title": "GymQuest Pro 订阅",
+        "type": "simple",
+        "body": "订阅是可选的。付款由 <strong>Apple（App Store）</strong>或 <strong>Google（Google Play）</strong>收取；我们永远看不到你的银行卡。我们使用 <strong>RevenueCat</strong> 来确认你是否拥有 Pro：它会收到应用生成的匿名标识符和商店购买凭证，不包含你的姓名、邮箱或训练数据。Pro 生效时不会显示或请求广告。更多信息：<a href=\"https://www.revenuecat.com/privacy\">revenuecat.com/privacy</a>"
       },
       {
         "title": "应用使用的权限",
         "type": "permissions",
         "permissions": [
-          { "icon": "🔔", "name": "通知 / 精确闹钟", "desc": "用于在您选择的日期和时间发送训练提醒，以及在连续记录面临中断时发送可选提醒。" },
-          { "icon": "💾", "name": "存储", "desc": "用于创建或读取您导出或导入的进度文件。" }
+          {
+            "icon": "🌐",
+            "name": "网络",
+            "desc": "仅用于加载广告和验证订阅。训练可离线进行。"
+          },
+          {
+            "icon": "🔔",
+            "name": "通知和精确闹钟",
+            "desc": "用于在您选择的日期和时间发送训练提醒，以及在连续记录面临中断时发送可选提醒。精确闹钟仅在 Android 上使用。"
+          },
+          {
+            "icon": "🔄",
+            "name": "设备启动（Android）",
+            "desc": "用于在手机重启后重新安排您的提醒。"
+          },
+          {
+            "icon": "🔋",
+            "name": "电池优化（Android，可选）",
+            "desc": "应用可能会请您将其排除在省电模式之外，以便提醒准时送达。您可以拒绝。"
+          },
+          {
+            "icon": "📳",
+            "name": "振动",
+            "desc": "训练时的触感反馈，可在设置中关闭。"
+          },
+          {
+            "icon": "🖼️",
+            "name": "保存到照片（iOS，仅在您要求时）",
+            "desc": "仅当您在分享进度卡片时选择“存储图像”时使用。应用从不读取您的相册。"
+          },
+          {
+            "icon": "🎯",
+            "name": "跟踪（iOS，可选）",
+            "desc": "应用会询问是否允许将广告标识符用于个性化广告。拒绝不会影响任何功能。"
+          }
         ],
-        "noTrack": "不使用任何广告标识符或分析和跟踪工具。没有广告，也没有应用内购买。我们不与第三方共享数据，因为我们不收集数据。"
+        "noTrack": "我们不使用分析工具，也不出售数据。你的训练进度绝不会与第三方共享。"
+      },
+      {
+        "title": "法律依据与第三方",
+        "type": "simple",
+        "body": "个性化广告数据的处理基于<strong>你的同意</strong>（GDPR 第 6(1)(a) 条），你可随时撤回；订阅数据的处理是为了<strong>履行购买合同</strong>（第 6(1)(b) 条）。服务提供方：<strong>Google Ireland Ltd.</strong>（AdMob）和 <strong>RevenueCat, Inc.</strong>（订阅状态），它们可能在符合 GDPR 保障的前提下在欧盟以外处理数据。"
       },
       {
         "title": "未成年人",
         "type": "simple",
-        "body": "该应用不收集任何用户的数据，包括未成年人。"
+        "body": "本应用适合所有年龄段。广告仅限适合所有人的内容（最高分级 PG），我们不会有意收集儿童数据。"
       },
       {
         "title": "删除您的数据",
         "type": "simple",
-        "body": "由于所有信息仅存储在您的设备上，您可以通过清除应用数据或卸载应用来删除它们。服务器上没有任何需要删除的内容，因为数据从未离开设备。"
+        "body": "你的进度只保存在设备上：可在 设置 → 重置进度 中删除，或清除应用数据、卸载应用。对于广告，你可以在 设置 → 广告隐私设置 中撤回同意，并在手机设置中重置广告 ID。如需 RevenueCat 删除与你匿名标识符关联的购买数据，请发送邮件至联系地址。"
       },
       {
         "title": "政策变更",
         "type": "simple",
         "body": "我们可能随时更新本政策。我们将在此URL发布当前版本。"
+      }
+    ]
+  },
+  "fr": {
+    "headerSub": "Politique de confidentialité",
+    "title": "Politique de confidentialité",
+    "updated": "Dernière mise à jour : décembre 2026",
+    "footer": "© 2026 GymQuest · Jonatan Ortega González · Espagne",
+    "contactLabel": "Une question ?",
+    "intro": "GymQuest est un RPG de fitness basé sur des exercices au poids du corps. Ta progression est enregistrée <strong>uniquement sur ton appareil</strong> : pas de compte ni de serveur à nous. La version gratuite affiche des publicités <strong>Google AdMob</strong> ; l'abonnement facultatif <strong>GymQuest Pro</strong> les supprime.",
+    "sections": [
+      {
+        "title": "Données collectées",
+        "type": "simple",
+        "body": "L'app ne demande ni inscription ni compte. Toute ta progression — niveau, expérience, attributs, séances, records, séries, succès, défis hebdomadaires, ajustements de difficulté, calendrier d'activité et préférences — est enregistrée <strong>uniquement sur ton appareil</strong> et n'est jamais envoyée ni à nous ni à des tiers. Nous ne collectons aucune donnée personnelle. Les seules données qui quittent l'appareil sont traitées par Google AdMob (publicité) et RevenueCat (abonnement), comme expliqué ci-dessous.</p><p style=\"color:#888;font-size:13px\">ℹ️ Si tu exportes ta progression, elle est copiée en texte dans le presse-papiers : elle ne quitte l'appareil que si tu la colles ou l'envoies. Les cartes à partager sont créées sur ton appareil et ne vont que là où tu les envoies."
+      },
+      {
+        "title": "Publicité (Google AdMob)",
+        "type": "simple",
+        "body": "Si tu n'es pas Pro, l'app affiche des publicités Google AdMob : une bannière dans la Bibliothèque et les Succès, de temps en temps une publicité plein écran à la fin d'une séance (jamais pendant l'entraînement) et des publicités avec récompense que tu ne vois que si tu le choisis. Pour les diffuser, Google peut recevoir l'<strong>identifiant publicitaire</strong> de l'appareil, l'adresse IP, le modèle et le système, la langue et des données d'interaction avec les publicités.<ul><li>Dans l'Espace économique européen, au Royaume-Uni et en Suisse, avant de demander des publicités, l'app affiche le formulaire de consentement de Google, où tu choisis d'accepter ou non les publicités personnalisées. Tu peux le modifier dans <strong>Réglages → Confidentialité des publicités</strong>.</li><li>Sur iOS, l'app te demande (App Tracking Transparency) si tu autorises le suivi. Si tu refuses, les publicités n'utilisent pas l'identifiant publicitaire.</li><li>Sur Android, tu peux réinitialiser ou supprimer ton identifiant publicitaire dans les réglages du système.</li><li>Ta progression, tes séances et ton nom de héros ne sont <strong>jamais</strong> envoyés à AdMob.</li></ul>Plus d'informations : <a href=\"https://policies.google.com/technologies/ads\">policies.google.com/technologies/ads</a>"
+      },
+      {
+        "title": "Abonnement GymQuest Pro",
+        "type": "simple",
+        "body": "L'abonnement est facultatif. Le paiement est encaissé par <strong>Apple (App Store)</strong> ou <strong>Google (Google Play)</strong> ; nous ne voyons jamais ta carte. Nous utilisons <strong>RevenueCat</strong> pour vérifier si tu as Pro : il reçoit un identifiant anonyme généré par l'app et les reçus d'achat de la boutique, sans ton nom, ton e-mail ni tes données d'entraînement. Avec Pro actif, aucune publicité n'est affichée ni demandée. Plus d'informations : <a href=\"https://www.revenuecat.com/privacy\">revenuecat.com/privacy</a>"
+      },
+      {
+        "title": "Autorisations utilisées par l'app",
+        "type": "permissions",
+        "permissions": [
+          {
+            "icon": "🌐",
+            "name": "Internet",
+            "desc": "Uniquement pour charger les publicités et vérifier l'abonnement. L'entraînement fonctionne hors ligne."
+          },
+          {
+            "icon": "🔔",
+            "name": "Notifications et alarmes exactes",
+            "desc": "Pour t'envoyer les rappels d'entraînement aux jours et à l'heure que tu choisis, et l'alerte facultative quand ta série est en danger. Les alarmes exactes ne sont utilisées que sur Android."
+          },
+          {
+            "icon": "🔄",
+            "name": "Démarrage de l'appareil (Android)",
+            "desc": "Pour reprogrammer tes rappels après le redémarrage du téléphone."
+          },
+          {
+            "icon": "🔋",
+            "name": "Optimisation de la batterie (Android, facultatif)",
+            "desc": "L'app peut te demander de l'exclure de l'économie de batterie pour que les rappels arrivent à l'heure. Tu peux refuser."
+          },
+          {
+            "icon": "📳",
+            "name": "Vibration",
+            "desc": "Retour haptique pendant l'entraînement. Tu peux la désactiver dans les Réglages."
+          },
+          {
+            "icon": "🖼️",
+            "name": "Enregistrer dans Photos (iOS, seulement si tu le demandes)",
+            "desc": "Uniquement quand tu choisis « Enregistrer l'image » en partageant une carte de progression. L'app ne lit jamais ta photothèque."
+          },
+          {
+            "icon": "🎯",
+            "name": "Suivi (iOS, facultatif)",
+            "desc": "L'app te demande si tu autorises l'utilisation de l'identifiant publicitaire pour des publicités personnalisées. Tu peux refuser sans perdre aucune fonction."
+          }
+        ],
+        "noTrack": "Nous n'utilisons aucun outil d'analyse et ne vendons aucune donnée. Ta progression n'est jamais partagée avec des tiers."
+      },
+      {
+        "title": "Base légale et tiers",
+        "type": "simple",
+        "body": "Nous traitons les données de publicité personnalisée avec <strong>ton consentement</strong> (art. 6.1.a RGPD), que tu peux retirer à tout moment, et celles de l'abonnement pour <strong>exécuter le contrat</strong> d'achat (art. 6.1.b). Prestataires : <strong>Google Ireland Ltd.</strong> (AdMob) et <strong>RevenueCat, Inc.</strong> (état de l'abonnement), qui peuvent traiter des données hors de l'UE avec les garanties du RGPD."
+      },
+      {
+        "title": "Mineurs",
+        "type": "simple",
+        "body": "L'app convient à tous les âges. Les publicités sont limitées à des contenus tous publics (classification maximale PG) et nous ne collectons pas sciemment de données d'enfants."
+      },
+      {
+        "title": "Suppression de tes données",
+        "type": "simple",
+        "body": "Ta progression n'est que sur ton appareil : supprime-la dans Réglages → Réinitialiser la progression, en effaçant les données de l'app ou en la désinstallant. Pour la publicité, tu peux retirer ton consentement dans Réglages → Confidentialité des publicités et réinitialiser ton identifiant publicitaire dans les réglages du téléphone. Pour que RevenueCat supprime les données d'achat liées à ton identifiant anonyme, écris-nous à l'adresse de contact."
+      },
+      {
+        "title": "Modifications de cette politique",
+        "type": "simple",
+        "body": "Nous pouvons mettre à jour cette politique à tout moment. La version en vigueur sera publiée à cette même URL."
+      }
+    ]
+  },
+  "it": {
+    "headerSub": "Informativa sulla privacy",
+    "title": "Informativa sulla privacy",
+    "updated": "Ultimo aggiornamento: dicembre 2026",
+    "footer": "© 2026 GymQuest · Jonatan Ortega González · Spagna",
+    "contactLabel": "Hai qualche dubbio?",
+    "intro": "GymQuest è un RPG di fitness con esercizi a corpo libero. I tuoi progressi sono salvati <strong>solo sul tuo dispositivo</strong>: niente account né server nostri. La versione gratuita mostra annunci di <strong>Google AdMob</strong>; l'abbonamento facoltativo <strong>GymQuest Pro</strong> li rimuove.",
+    "sections": [
+      {
+        "title": "Dati che raccogliamo",
+        "type": "simple",
+        "body": "L'app non richiede registrazione né account. Tutti i tuoi progressi — livello, esperienza, attributi, allenamenti, record, serie, obiettivi, sfide settimanali, regolazioni di difficoltà, calendario delle attività e preferenze — sono salvati <strong>solo sul tuo dispositivo</strong> e non vengono mai inviati a noi né a terzi. Non raccogliamo dati personali. Gli unici dati che lasciano il dispositivo sono trattati da Google AdMob (pubblicità) e RevenueCat (abbonamento), come spiegato sotto.</p><p style=\"color:#888;font-size:13px\">ℹ️ Se esporti i tuoi progressi, vengono copiati come testo negli appunti: lasciano il dispositivo solo se li incolli o li invii. Le schede da condividere sono create sul tuo dispositivo e vanno solo dove le invii tu."
+      },
+      {
+        "title": "Pubblicità (Google AdMob)",
+        "type": "simple",
+        "body": "Se non sei Pro, l'app mostra annunci Google AdMob: un banner nella Libreria e negli Obiettivi, ogni tanto un annuncio a schermo intero alla fine di una sessione (mai durante l'allenamento) e annunci con premio che vedi solo se lo scegli tu. Per mostrarli, Google può ricevere l'<strong>identificativo pubblicitario</strong> del dispositivo, l'indirizzo IP, modello e sistema operativo, lingua e dati di interazione con gli annunci.<ul><li>Nello Spazio economico europeo, nel Regno Unito e in Svizzera, prima di richiedere annunci l'app mostra il modulo di consenso di Google, dove scegli se accettare annunci personalizzati. Puoi cambiarlo in <strong>Impostazioni → Privacy degli annunci</strong>.</li><li>Su iOS, l'app ti chiede (App Tracking Transparency) se consenti il tracciamento. Se rifiuti, gli annunci non usano l'identificativo pubblicitario.</li><li>Su Android puoi reimpostare o eliminare l'ID pubblicità nelle impostazioni di sistema.</li><li>I tuoi progressi, allenamenti e nome dell'eroe non vengono <strong>mai</strong> inviati ad AdMob.</li></ul>Maggiori informazioni: <a href=\"https://policies.google.com/technologies/ads\">policies.google.com/technologies/ads</a>"
+      },
+      {
+        "title": "Abbonamento GymQuest Pro",
+        "type": "simple",
+        "body": "L'abbonamento è facoltativo. Il pagamento è riscosso da <strong>Apple (App Store)</strong> o <strong>Google (Google Play)</strong>; non vediamo mai la tua carta. Usiamo <strong>RevenueCat</strong> per verificare se hai Pro: riceve un identificativo anonimo generato dall'app e le ricevute d'acquisto dello store, senza nome, email o dati di allenamento. Con Pro attivo non vengono mostrati né richiesti annunci. Maggiori informazioni: <a href=\"https://www.revenuecat.com/privacy\">revenuecat.com/privacy</a>"
+      },
+      {
+        "title": "Permessi utilizzati dall'app",
+        "type": "permissions",
+        "permissions": [
+          {
+            "icon": "🌐",
+            "name": "Internet",
+            "desc": "Solo per caricare gli annunci e verificare l'abbonamento. L'allenamento funziona offline."
+          },
+          {
+            "icon": "🔔",
+            "name": "Notifiche e sveglie esatte",
+            "desc": "Per inviarti i promemoria di allenamento nei giorni e all'ora che scegli, e l'avviso opzionale quando la tua serie è in pericolo. Le sveglie esatte si usano solo su Android."
+          },
+          {
+            "icon": "🔄",
+            "name": "Avvio del dispositivo (Android)",
+            "desc": "Per riprogrammare i tuoi promemoria dopo il riavvio del telefono."
+          },
+          {
+            "icon": "🔋",
+            "name": "Ottimizzazione batteria (Android, opzionale)",
+            "desc": "L'app può chiederti di escluderla dal risparmio energetico perché i promemoria arrivino puntuali. Puoi rifiutare."
+          },
+          {
+            "icon": "📳",
+            "name": "Vibrazione",
+            "desc": "Feedback aptico durante l'allenamento. Puoi disattivarla nelle Impostazioni."
+          },
+          {
+            "icon": "🖼️",
+            "name": "Salva in Foto (iOS, solo se lo chiedi)",
+            "desc": "Solo quando scegli «Salva immagine» condividendo una card dei progressi. L'app non legge mai la tua libreria foto."
+          },
+          {
+            "icon": "🎯",
+            "name": "Tracciamento (iOS, facoltativo)",
+            "desc": "L'app ti chiede se consenti l'uso dell'identificativo pubblicitario per annunci personalizzati. Puoi rifiutare senza perdere alcuna funzione."
+          }
+        ],
+        "noTrack": "Non usiamo strumenti di analisi e non vendiamo dati. I tuoi progressi non vengono mai condivisi con terzi."
+      },
+      {
+        "title": "Base giuridica e terzi",
+        "type": "simple",
+        "body": "Trattiamo i dati per la pubblicità personalizzata con <strong>il tuo consenso</strong> (art. 6.1.a GDPR), revocabile in qualsiasi momento, e quelli dell'abbonamento per <strong>eseguire il contratto</strong> d'acquisto (art. 6.1.b). Fornitori: <strong>Google Ireland Ltd.</strong> (AdMob) e <strong>RevenueCat, Inc.</strong> (stato dell'abbonamento), che possono trattare dati fuori dall'UE con le garanzie del GDPR."
+      },
+      {
+        "title": "Minori",
+        "type": "simple",
+        "body": "L'app è adatta a tutte le età. Gli annunci sono limitati a contenuti per tutti (classificazione massima PG) e non raccogliamo consapevolmente dati di minori."
+      },
+      {
+        "title": "Eliminazione dei tuoi dati",
+        "type": "simple",
+        "body": "I tuoi progressi sono solo sul dispositivo: eliminali da Impostazioni → Azzera progressi, cancellando i dati dell'app o disinstallandola. Per la pubblicità puoi revocare il consenso in Impostazioni → Privacy degli annunci e reimpostare l'ID pubblicità nelle impostazioni del telefono. Per far eliminare a RevenueCat i dati d'acquisto legati al tuo identificativo anonimo, scrivici all'indirizzo di contatto."
+      },
+      {
+        "title": "Modifiche a questa informativa",
+        "type": "simple",
+        "body": "Possiamo aggiornare questa informativa in qualsiasi momento. Pubblicheremo la versione in vigore a questo stesso URL."
+      }
+    ]
+  },
+  "ca": {
+    "headerSub": "Política de privadesa",
+    "title": "Política de privadesa",
+    "updated": "Darrera actualització: desembre de 2026",
+    "footer": "© 2026 GymQuest · Jonatan Ortega González · Espanya",
+    "contactLabel": "Tens algun dubte?",
+    "intro": "GymQuest és un RPG de fitness amb exercicis de pes corporal. El teu progrés es desa <strong>només al teu dispositiu</strong>: no hi ha comptes ni servidors propis. La versió gratuïta mostra anuncis de <strong>Google AdMob</strong>; la subscripció opcional <strong>GymQuest Pro</strong> els treu.",
+    "sections": [
+      {
+        "title": "Dades que recopilem",
+        "type": "simple",
+        "body": "L'app no requereix registre ni compte. Tot el teu progrés — nivell, experiència, atributs, entrenaments, rècords, ratxes, assoliments, reptes setmanals, ajustos de dificultat, calendari d'activitat i preferències — es desa <strong>només al teu dispositiu</strong> i mai no s'envia ni a nosaltres ni a tercers. No recopilem dades personals. Les úniques dades que surten del dispositiu les tracten Google AdMob (anuncis) i RevenueCat (subscripció), com s'explica a continuació.</p><p style=\"color:#888;font-size:13px\">ℹ️ Si exportes el progrés, es copia com a text al porta-retalls: només surt del dispositiu si tu l'enganxes o l'envies. Les targetes per compartir es generen al teu dispositiu i només van on tu les enviïs."
+      },
+      {
+        "title": "Anuncis (Google AdMob)",
+        "type": "simple",
+        "body": "Si no ets Pro, l'app mostra anuncis de Google AdMob: un bàner a la Biblioteca i als Assoliments, de tant en tant un anunci a pantalla completa en acabar una sessió (mai durant l'entrenament) i anuncis amb recompensa que només veus si tu ho tries. Per servir-los, Google pot rebre l'<strong>identificador de publicitat</strong> del dispositiu, l'adreça IP, el model i el sistema operatiu, l'idioma i dades d'interacció amb els anuncis.<ul><li>A l'Espai Econòmic Europeu, el Regne Unit i Suïssa, abans de demanar anuncis l'app mostra el formulari de consentiment de Google, on decideixes si acceptes anuncis personalitzats. Ho pots canviar a <strong>Ajustos → Privacitat dels anuncis</strong>.</li><li>A iOS, l'app et pregunta (App Tracking Transparency) si permets el seguiment. Si ho rebutges, els anuncis no fan servir l'identificador de publicitat.</li><li>A Android pots restablir o eliminar el teu ID de publicitat a la configuració del sistema.</li><li>El teu progrés, els entrenaments i el nom de l'heroi <strong>mai</strong> no s'envien a AdMob.</li></ul>Més informació: <a href=\"https://policies.google.com/technologies/ads\">policies.google.com/technologies/ads</a>"
+      },
+      {
+        "title": "Subscripció GymQuest Pro",
+        "type": "simple",
+        "body": "La subscripció és opcional. El pagament el cobra <strong>Apple (App Store)</strong> o <strong>Google (Google Play)</strong>; mai no veiem la teva targeta. Fem servir <strong>RevenueCat</strong> per comprovar si tens Pro: rep un identificador anònim generat per l'app i els justificants de compra de la botiga, sense el teu nom, correu ni dades d'entrenament. Amb Pro actiu no es mostren ni es demanen anuncis. Més informació: <a href=\"https://www.revenuecat.com/privacy\">revenuecat.com/privacy</a>"
+      },
+      {
+        "title": "Permisos que utilitza l'app",
+        "type": "permissions",
+        "permissions": [
+          {
+            "icon": "🌐",
+            "name": "Internet",
+            "desc": "Només per carregar anuncis i comprovar la subscripció. L'entrenament funciona sense connexió."
+          },
+          {
+            "icon": "🔔",
+            "name": "Notificacions i alarmes exactes",
+            "desc": "Per enviar-te els recordatoris d'entrenament els dies i l'hora que triïs, i l'avís opcional quan la teva ratxa està en perill. Les alarmes exactes només s'utilitzen a Android."
+          },
+          {
+            "icon": "🔄",
+            "name": "Inici del dispositiu (Android)",
+            "desc": "Per tornar a programar els recordatoris després de reiniciar el mòbil."
+          },
+          {
+            "icon": "🔋",
+            "name": "Optimització de bateria (Android, opcional)",
+            "desc": "L'app et pot demanar que l'excloguis de l'estalvi de bateria perquè els recordatoris arribin a l'hora. Pots rebutjar-ho."
+          },
+          {
+            "icon": "📳",
+            "name": "Vibració",
+            "desc": "Resposta hàptica durant l'entrenament. La pots desactivar a Ajustos."
+          },
+          {
+            "icon": "🖼️",
+            "name": "Desar a Fotos (iOS, només si ho demanes)",
+            "desc": "Únicament quan tries «Desa la imatge» en compartir una targeta de progrés. L'app no llegeix mai la teva galeria."
+          },
+          {
+            "icon": "🎯",
+            "name": "Seguiment (iOS, opcional)",
+            "desc": "L'app et pregunta si permets fer servir l'identificador de publicitat per a anuncis personalitzats. Pots rebutjar-ho sense perdre cap funció."
+          }
+        ],
+        "noTrack": "No fem servir eines d'analítica ni venem dades. El teu progrés d'entrenament mai no es comparteix amb tercers."
+      },
+      {
+        "title": "Base legal i tercers",
+        "type": "simple",
+        "body": "Tractem les dades d'anuncis personalitzats amb <strong>el teu consentiment</strong> (art. 6.1.a RGPD), que pots retirar quan vulguis, i les de la subscripció per <strong>executar el contracte</strong> de compra (art. 6.1.b). Proveïdors: <strong>Google Ireland Ltd.</strong> (AdMob) i <strong>RevenueCat, Inc.</strong> (estat de la subscripció), que poden tractar dades fora de la UE amb les garanties del RGPD."
+      },
+      {
+        "title": "Menors",
+        "type": "simple",
+        "body": "L'app és apta per a tots els públics. Els anuncis es limiten a contingut apte per a tothom (classificació màxima PG) i no recopilem conscientment dades de menors."
+      },
+      {
+        "title": "Eliminació de les teves dades",
+        "type": "simple",
+        "body": "El teu progrés només és al dispositiu: esborra'l a Ajustos → Reinicia el progrés, esborrant les dades de l'app o desinstal·lant-la. Per als anuncis, pots retirar el consentiment a Ajustos → Privacitat dels anuncis i restablir el teu ID de publicitat a la configuració del mòbil. Perquè RevenueCat esborri les dades de compra associades al teu identificador anònim, escriu-nos a l'adreça de contacte."
+      },
+      {
+        "title": "Canvis en aquesta política",
+        "type": "simple",
+        "body": "Podem actualitzar aquesta política en qualsevol moment. Publicarem la versió vigent en aquesta mateixa URL."
+      }
+    ]
+  },
+  "eu": {
+    "headerSub": "Pribatutasun-politika",
+    "title": "Pribatutasun-politika",
+    "updated": "Azken eguneratzea: 2026ko abendua",
+    "footer": "© 2026 GymQuest · Jonatan Ortega González · Espainia",
+    "contactLabel": "Zalantzarik baduzu?",
+    "intro": "GymQuest gorputz-pisuko ariketetan oinarritutako fitness RPG bat da. Zure aurrerapena <strong>zure gailuan bakarrik</strong> gordetzen da: ez dago konturik ez gure zerbitzaririk. Doako bertsioak <strong>Google AdMob</strong>-en iragarkiak erakusten ditu; aukerako <strong>GymQuest Pro</strong> harpidetzak kendu egiten ditu.",
+    "sections": [
+      {
+        "title": "Biltzen ditugun datuak",
+        "type": "simple",
+        "body": "Aplikazioak ez du erregistrorik ez konturik behar. Zure aurrerapen osoa — maila, esperientzia, atributuak, entrenamenduak, errekorrak, segidak, lorpenak, asteko erronkak, zailtasun-doikuntzak, jarduera-egutegia eta hobespenak — <strong>zure gailuan bakarrik</strong> gordetzen da eta ez zaigu inoiz bidaltzen, ez guri ez hirugarrenei. Ez dugu datu pertsonalik biltzen. Gailutik ateratzen diren datu bakarrak Google AdMob-ek (iragarkiak) eta RevenueCat-ek (harpidetza) tratatzen dituzte, jarraian azaltzen den bezala.</p><p style=\"color:#888;font-size:13px\">ℹ️ Aurrerapena esportatzen baduzu, testu gisa kopiatzen da arbelera: zuk itsatsi edo bidaltzen baduzu bakarrik ateratzen da gailutik. Partekatzeko txartelak zure gailuan sortzen dira eta zuk bidaltzen dituzun lekura bakarrik doaz."
+      },
+      {
+        "title": "Iragarkiak (Google AdMob)",
+        "type": "simple",
+        "body": "Pro ez bazara, aplikazioak Google AdMob-en iragarkiak erakusten ditu: banner bat Liburutegian eta Lorpenetan, noizean behin pantaila osoko iragarki bat saioa amaitzean (inoiz ez entrenatzen ari zarela) eta zuk aukeratzen baduzu bakarrik ikusten dituzun sari-iragarkiak. Horiek erakusteko, Google-k gailuaren <strong>publizitate-identifikatzailea</strong>, IP helbidea, gailuaren modeloa eta sistema eragilea, hizkuntza eta iragarkiekiko interakzio-datuak jaso ditzake.<ul><li>Europako Esparru Ekonomikoan, Erresuma Batuan eta Suitzan, iragarkiak eskatu aurretik aplikazioak Google-ren baimen-formularioa erakusten du, eta zuk erabakitzen duzu iragarki pertsonalizatuak onartzen dituzun. <strong>Ezarpenak → Iragarkien pribatutasuna</strong> atalean alda dezakezu.</li><li>iOS-en, aplikazioak galdetzen dizu (App Tracking Transparency) jarraipena baimentzen duzun. Ukatzen baduzu, iragarkiek ez dute publizitate-identifikatzailea erabiltzen.</li><li>Android-en zure publizitate-IDa berrezarri edo ezaba dezakezu sistemaren ezarpenetan.</li><li>Zure aurrerapena, entrenamenduak eta heroiaren izena <strong>inoiz ez</strong> dira AdMob-era bidaltzen.</li></ul>Informazio gehiago: <a href=\"https://policies.google.com/technologies/ads\">policies.google.com/technologies/ads</a>"
+      },
+      {
+        "title": "GymQuest Pro harpidetza",
+        "type": "simple",
+        "body": "Harpidetza aukerakoa da. Ordainketa <strong>Apple-k (App Store)</strong> edo <strong>Google-k (Google Play)</strong> kobratzen du; guk ez dugu inoiz zure txartela ikusten. <strong>RevenueCat</strong> erabiltzen dugu Pro duzun egiaztatzeko: aplikazioak sortutako identifikatzaile anonimo bat eta dendako erosketa-ziurtagiriak jasotzen ditu, zure izena, posta elektronikoa edo entrenamendu-daturik gabe. Pro aktibo dagoenean ez da iragarkirik erakusten ez eskatzen. Informazio gehiago: <a href=\"https://www.revenuecat.com/privacy\">revenuecat.com/privacy</a>"
+      },
+      {
+        "title": "Aplikazioak erabiltzen dituen baimenak",
+        "type": "permissions",
+        "permissions": [
+          {
+            "icon": "🌐",
+            "name": "Internet",
+            "desc": "Iragarkiak kargatzeko eta harpidetza egiaztatzeko bakarrik. Entrenamenduak konexiorik gabe funtzionatzen du."
+          },
+          {
+            "icon": "🔔",
+            "name": "Jakinarazpenak eta alarma zehatzak",
+            "desc": "Aukeratzen dituzun egun eta orduetan entrenamendu-gogorarazpenak bidaltzeko, eta zure segida arriskuan dagoenean aukerako abisua emateko. Alarma zehatzak Android-en bakarrik erabiltzen dira."
+          },
+          {
+            "icon": "🔄",
+            "name": "Gailuaren abiaraztea (Android)",
+            "desc": "Mugikorra berrabiarazi ondoren zure gogorarazpenak berriro programatzeko."
+          },
+          {
+            "icon": "🔋",
+            "name": "Bateriaren optimizazioa (Android, aukerakoa)",
+            "desc": "Aplikazioak bateria-aurrezpenetik kanpo uzteko eska diezazuke, gogorarazpenak garaiz irits daitezen. Uko egin diezaiokezu."
+          },
+          {
+            "icon": "📳",
+            "name": "Bibrazioa",
+            "desc": "Erantzun haptikoa entrenamenduan. Ezarpenetan desaktiba dezakezu."
+          },
+          {
+            "icon": "🖼️",
+            "name": "Gorde Argazkietan (iOS, zuk eskatzen baduzu bakarrik)",
+            "desc": "Aurrerapen-txartel bat partekatzean «Gorde irudia» aukeratzen duzunean bakarrik. Aplikazioak ez du inoiz zure argazki-liburutegia irakurtzen."
+          },
+          {
+            "icon": "🎯",
+            "name": "Jarraipena (iOS, aukerakoa)",
+            "desc": "Aplikazioak galdetzen dizu publizitate-identifikatzailea iragarki pertsonalizatuetarako erabiltzea baimentzen duzun. Uka dezakezu inolako funtziorik galdu gabe."
+          }
+        ],
+        "noTrack": "Ez dugu analitika-tresnarik erabiltzen eta ez dugu daturik saltzen. Zure entrenamendu-aurrerapena ez da inoiz hirugarrenekin partekatzen."
+      },
+      {
+        "title": "Oinarri juridikoa eta hirugarrenak",
+        "type": "simple",
+        "body": "Iragarki pertsonalizatuen datuak <strong>zure baimenarekin</strong> tratatzen ditugu (DBEO 6.1.a art.), nahi duzunean ken dezakezuna, eta harpidetzarenak erosketa-<strong>kontratua betetzeko</strong> (6.1.b art.). Hornitzaileak: <strong>Google Ireland Ltd.</strong> (AdMob) eta <strong>RevenueCat, Inc.</strong> (harpidetzaren egoera); datuak EBtik kanpo trata ditzakete DBEOren bermeekin."
+      },
+      {
+        "title": "Adingabeak",
+        "type": "simple",
+        "body": "Aplikazioa adin guztietarako egokia da. Iragarkiak guztientzako egokiak diren edukietara mugatzen dira (gehienez PG sailkapena) eta ez dugu jakinaren gainean adingabeen daturik biltzen."
+      },
+      {
+        "title": "Zure datuak ezabatzea",
+        "type": "simple",
+        "body": "Zure aurrerapena gailuan bakarrik dago: ezabatu Ezarpenak → Berrabiarazi aurrerapena atalean, aplikazioaren datuak ezabatuz edo desinstalatuz. Iragarkietarako, baimena ken dezakezu Ezarpenak → Iragarkien pribatutasuna atalean eta publizitate-IDa berrezarri mugikorraren ezarpenetan. RevenueCat-ek zure identifikatzaile anonimoari lotutako erosketa-datuak ezaba ditzan, idatzi kontaktu-helbidera."
+      },
+      {
+        "title": "Politika honen aldaketak",
+        "type": "simple",
+        "body": "Politika hau edozein unetan egunera dezakegu. Indarrean dagoen bertsioa URL honetan bertan argitaratuko dugu."
       }
     ]
   }
@@ -437,8 +969,21 @@ function render(lang) {
   document.getElementById('content').innerHTML = html;
 }
 
-const lang = new URLSearchParams(window.location.search).get('lang') || 'es';
-render(['es','en','de','zh'].includes(lang) ? lang : 'es');
+// Idioma: ?lang=xx; si no se indica, el del navegador (si lo tenemos).
+const SUPPORTED = ['es','en','de','zh','fr','it','ca','eu'];
+function pickLang() {
+  const q = new URLSearchParams(window.location.search).get('lang');
+  if (q && SUPPORTED.includes(q)) return q;
+  for (const l of (navigator.languages || [navigator.language || 'es'])) {
+    const code = String(l).toLowerCase().split('-')[0];
+    if (SUPPORTED.includes(code)) return code;
+    if (code === 'gl') return 'es';
+  }
+  return 'en'; // como la app: idioma no soportado → inglés
+}
+const lang = pickLang();
+document.documentElement.lang = lang;
+render(lang);
 </script>
 </body>
 </html>
