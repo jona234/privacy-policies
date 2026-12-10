@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Puentazo · ¿Cuándo hago puente?</title>
+  <meta name="description" content="Puentazo cruza los festivos de tu municipio con tus vacaciones y te dice qué días pedir para encadenar el máximo de días libres. Para toda España, sin cuenta.">
+  <link rel="icon" type="image/png" href="img/icon.png">
+  <style>
+    /* The app's own palette (lib/theme/tokens.dart): sunset orange → rose, teal "free" days. */
+    :root {
+      --bg: #FFF8F0; --surface: #FFFFFF; --ink: #1E2A3A; --ink2: #5F6B7A; --line: #F0DFCF;
+      --accent: #C0431F; --accent-text: #B03C1B; --on-accent: #FFFFFF; --soft: #FDEFE2; --cyan: #B83A5E;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #14181F; --surface: #1D232D; --ink: #F2EFEA; --ink2: #A5AEBB; --line: #2F3745;
+              --accent: #FF8A63; --accent-text: #FF8A63; --on-accent: #2A1006; --soft: #252C38; --cyan: #FF7AA2; }
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    [hidden] { display: none !important; }
+    body { background: var(--bg); color: var(--ink); font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; line-height: 1.55; }
+    a { color: var(--accent-text); }
+    .wrap { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+    h1, h2 { font-weight: 800; letter-spacing: -.02em; line-height: 1.08; text-wrap: balance; }
+
+    header { display: flex; align-items: center; justify-content: space-between; padding: 20px 0; gap: 12px; }
+    .brand { display: flex; align-items: center; gap: 10px; font-size: 22px; font-weight: 800; letter-spacing: -.02em; text-decoration: none; color: var(--ink); }
+    .brand img { width: 42px; height: 42px; border-radius: 11px; }
+    .brand span { color: var(--accent-text); }
+    .langs { display: flex; gap: 6px; }
+    .langs button { background: none; border: 1px solid var(--line); color: var(--ink2); font: 600 13px system-ui, sans-serif; padding: 6px 10px; border-radius: 99px; cursor: pointer; }
+    .langs button[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+    .langs button:focus-visible, .btn:focus-visible { outline: 2px solid var(--accent-text); outline-offset: 2px; }
+
+    .hero { display: grid; grid-template-columns: 1.1fr 1fr; gap: 40px; align-items: center; padding: 28px 0 48px; }
+    .hero h1 { font-size: clamp(34px, 5.2vw, 56px); }
+    .hero h1 em { font-style: normal; background: linear-gradient(90deg, var(--accent), var(--cyan)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .hero p { color: var(--ink2); font-size: 18px; margin: 18px 0 28px; max-width: 36em; }
+    .stores { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+    .btn { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 700; font-size: 16px; padding: 14px 20px; border-radius: 14px; }
+    .btn.primary { background: var(--accent); color: var(--on-accent); }
+    .btn.ghost { border: 1.5px solid var(--ink); color: var(--ink); }
+    .btn.soon { border: 1.5px dashed var(--line); color: var(--ink2); cursor: default; }
+    .btn.soon small { font-weight: 600; font-size: 13px; }
+    .btn svg { width: 20px; height: 20px; }
+    .hero-shot { justify-self: center; width: min(320px, 80vw); border-radius: 28px; box-shadow: 0 24px 60px rgba(184, 58, 94, .30); }
+
+    .shots { display: flex; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 8px 0 24px; }
+    .shots img { flex: 0 0 auto; width: 230px; border-radius: 20px; scroll-snap-align: start; box-shadow: 0 10px 30px rgba(184, 58, 94, .18); }
+
+    section { padding: 36px 0; }
+    section h2 { font-size: clamp(26px, 3.4vw, 36px); margin-bottom: 20px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+    #plans { grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); }
+    .card { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 18px 20px; }
+    .card b { display: block; font-size: 16px; margin-bottom: 4px; }
+    .card span { color: var(--ink2); font-size: 15px; }
+    .card i { display: block; width: 10px; height: 10px; border-radius: 50%; margin-bottom: 10px; background: linear-gradient(135deg, var(--accent), var(--cyan)); }
+    .card.plan b { font-size: 22px; font-weight: 800; letter-spacing: -.01em; }
+    .tag { display: inline-block; background: var(--soft); color: var(--accent-text); font-size: 12px; font-weight: 700; padding: 2px 8px; border-radius: 99px; margin-top: 8px; }
+    .note { color: var(--ink2); font-size: 15px; margin-top: 14px; max-width: 46em; }
+
+    footer { border-top: 1px solid var(--line); margin-top: 24px; padding: 28px 0 40px; color: var(--ink2); font-size: 14px; display: flex; flex-wrap: wrap; gap: 10px 22px; justify-content: space-between; }
+    footer nav { display: flex; flex-wrap: wrap; gap: 8px 18px; }
+
+    @media (max-width: 760px) {
+      .hero { grid-template-columns: 1fr; padding-top: 8px; }
+      .hero-shot { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="./"><img src="img/icon.png" alt=""><b>Puent<span>azo</span></b></a>
+      <div class="langs" role="group" aria-label="Idioma / Language">
+        <button type="button" data-set-lang="es">ES</button>
+        <button type="button" data-set-lang="en">EN</button>
+      </div>
+    </header>
+
+    <div class="hero">
+      <div>
+        <h1 data-i18n-html="heroTitle"></h1>
+        <p data-i18n="heroText"></p>
+        <div class="stores">
+          <a class="btn primary" id="appstore" hidden>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.5 2.1-3.6-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.2 1-4 2.5-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8s1.9.8 3.2.7c1.3 0 2.1-1.2 2.9-2.4.9-1.4 1.3-2.7 1.3-2.8-.1 0-2.4-.9-2.4-4zM14 5.4c.7-.8 1.1-1.9 1-3-1 0-2.1.6-2.8 1.4-.6.7-1.2 1.8-1 2.9 1 .1 2.1-.5 2.8-1.3z"/></svg>
+            <span>App Store</span>
+          </a>
+          <span class="btn soon" id="appstore-soon">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.5 2.1-3.6-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.2 1-4 2.5-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8s1.9.8 3.2.7c1.3 0 2.1-1.2 2.9-2.4.9-1.4 1.3-2.7 1.3-2.8-.1 0-2.4-.9-2.4-4zM14 5.4c.7-.8 1.1-1.9 1-3-1 0-2.1.6-2.8 1.4-.6.7-1.2 1.8-1 2.9 1 .1 2.1-.5 2.8-1.3z"/></svg>
+            <span>App Store <small data-i18n="soon"></small></span>
+          </span>
+          <a class="btn ghost" id="play" hidden>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.5v19l10-9.5L4 2.5zm11.4 10.9-2.2 2.1 2.6 2.5 4.3-2.4c.8-.5.8-1.6 0-2.1l-2.6-1.5-2.1 1.4zM5.6 1.6l9.9 9-2.2 2.1L5.6 1.6zm0 20.8 7.7-7.1 2.2 2.1-9.9 5z"/></svg>
+            <span>Google Play</span>
+          </a>
+          <span class="btn soon" id="play-soon">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.5v19l10-9.5L4 2.5zm11.4 10.9-2.2 2.1 2.6 2.5 4.3-2.4c.8-.5.8-1.6 0-2.1l-2.6-1.5-2.1 1.4zM5.6 1.6l9.9 9-2.2 2.1L5.6 1.6zm0 20.8 7.7-7.1 2.2 2.1-9.9 5z"/></svg>
+            <span>Google Play <small data-i18n="soon"></small></span>
+          </span>
+        </div>
+      </div>
+      <img class="hero-shot" data-shot="puentes" alt="">
+    </div>
+
+    <div class="shots">
+      <img data-shot="puentes" alt="">
+      <img data-shot="detalle" alt="">
+      <img data-shot="plan" alt="">
+      <img data-shot="pareja" alt="">
+      <img data-shot="quincenas" alt="">
+    </div>
+
+    <section>
+      <h2 data-i18n="featuresTitle"></h2>
+      <div class="grid" id="features"></div>
+    </section>
+
+    <section>
+      <h2 data-i18n="plansTitle"></h2>
+      <div class="grid" id="plans"></div>
+      <p class="note" data-i18n="plansNote"></p>
+    </section>
+
+    <section>
+      <h2 data-i18n="privacyTitle"></h2>
+      <p class="note" data-i18n="privacyText"></p>
+      <p class="note" data-i18n="safetyNote"></p>
+    </section>
+
+    <footer>
+      <nav>
+        <a data-link="privacy" data-i18n="linkPrivacy"></a>
+        <a data-link="terms" data-i18n="linkTerms"></a>
+        <a href="mailto:devlicius.online@gmail.com">devlicius.online@gmail.com</a>
+      </nav>
+      <span>© 2026 Jonatan Ortega González · <span data-i18n="country"></span></span>
+    </footer>
+  </div>
+
+  <script>
+    // App Store button: Puentazo's Apple ID is 6838509532; set it here once the app is live (until then: "coming soon").
+    const APP_STORE_ID = '';
+    // Google Play button: set to true once Puentazo is live in production (until then it shows "coming soon").
+    const PLAY_LIVE = false;
+
+    const T = {
+      es: {
+        title: 'Puentazo · ¿Cuándo hago puente?',
+        heroTitle: 'Pide menos días y <em>encadena más puentes</em>',
+        heroText: 'Puentazo cruza los festivos de tu municipio con tus días de vacaciones y te dice exactamente qué días pedir para sacar el máximo de días libres seguidos. Para toda España y sin cuenta.',
+        soon: '· próximamente',
+        featuresTitle: 'Qué hace',
+        features: [
+          ['Los festivos de tu municipio', 'Nacionales, de tu comunidad y locales, para más de 8.000 municipios de España. Puedes añadir los tuyos a mano.'],
+          ['Los mejores puentes', 'Un ranking de lo que rinde cada día que pides: pide 1 y consigue 5 libres.'],
+          ['Tu año entero, planificado', 'Reparte todas tus vacaciones en un plan anual para sacar el máximo de días libres.'],
+          ['Como se piden en tu trabajo', 'Días laborables o naturales, semanas, quincenas fijas o libres o el mes entero, en los meses que elijas.'],
+          ['Modo pareja y modo peques', 'Los puentes en los que libráis los dos, aunque viváis en municipios distintos, y los días sin cole en los que trabajas.'],
+          ['Compártelo y al calendario', 'Una tarjeta para WhatsApp e Instagram, exportación al calendario y widget en la pantalla de inicio.'],
+        ],
+        plansTitle: 'Planes',
+        plans: [
+          ['Gratis', 'Todos los puentes, con anuncios. El plan anual y el modo pareja se desbloquean 24 h viendo un vídeo.', ''],
+          ['Quitar anuncios', 'Sin anuncios para siempre y con el plan anual y el modo pareja siempre desbloqueados.', 'Pago único'],
+        ],
+        plansNote: 'La compra se hace desde el App Store o Google Play y se puede restaurar al cambiar de móvil. Los precios pueden variar según el país.',
+        privacyTitle: 'Sin cuenta y sin registro',
+        privacyText: 'Tus vacaciones y tus planes se guardan solo en tu móvil. Para conocer los festivos, la app pide a festivos.io el calendario de tu municipio (solo el código del municipio y el año). Lo demás que sale del móvil es lo que Google AdMob y RevenueCat necesitan para mostrar los anuncios y gestionar la compra.',
+        safetyNote: 'Festivos: festivos.io (CC BY 4.0). Confirma siempre con tu empresa los días que pides.',
+        linkPrivacy: 'Política de privacidad', linkTerms: 'Términos de uso',
+        country: 'España',
+      },
+      en: {
+        title: 'Puentazo · Make the most of Spain\'s holidays',
+        heroTitle: 'Request fewer days, <em>get longer breaks</em>',
+        heroText: 'Puentazo matches your town\'s public holidays with your vacation days and tells you exactly which days to request for the longest runs of days off. For all of Spain, with no account.',
+        soon: '· coming soon',
+        featuresTitle: 'What it does',
+        features: [
+          ['Your town\'s holidays', 'National, regional and local holidays for over 8,000 towns in Spain. Add your own by hand.'],
+          ['The best bridges', 'A ranking of how far each requested day goes: request 1, get 5 days off.'],
+          ['Your whole year, planned', 'Spread all your vacation across a yearly plan for the most days off.'],
+          ['The way your job works', 'Working or calendar days, weeks, fixed or free fortnights or a whole month, in the months you choose.'],
+          ['Couple and kids modes', 'Bridges you can both take, even in different towns, and the school-free days when you work.'],
+          ['Share it, add it to your calendar', 'A card for WhatsApp and Instagram, calendar export and a home screen widget.'],
+        ],
+        plansTitle: 'Plans',
+        plans: [
+          ['Free', 'Every bridge, with ads. Unlock the yearly plan and couple mode for 24 h by watching a video.', ''],
+          ['Remove ads', 'No ads, for good, with the yearly plan and couple mode always unlocked.', 'One-time payment'],
+        ],
+        plansNote: 'The purchase goes through the App Store or Google Play and can be restored on a new phone. Prices may vary by country.',
+        privacyTitle: 'No account, no sign-up',
+        privacyText: 'Your vacation and plans are stored only on your phone. To know the holidays, the app asks festivos.io for your town\'s calendar (just the town code and the year). All else that leaves your phone is what Google AdMob and RevenueCat need to show ads and handle the purchase.',
+        safetyNote: 'Holidays: festivos.io (CC BY 4.0). Always check the days you request with your employer.',
+        linkPrivacy: 'Privacy policy', linkTerms: 'Terms of use',
+        country: 'Spain',
+      },
+    };
+    const BASE = '../';
+    const LINKS = { privacy: 'puentazo.html', terms: 'puentazo-terminos.html' };
+    if (APP_STORE_ID) {
+      const a = document.getElementById('appstore');
+      a.href = 'https://apps.apple.com/app/id' + APP_STORE_ID; a.hidden = false;
+      document.getElementById('appstore-soon').hidden = true;
+    }
+    if (PLAY_LIVE) {
+      const p = document.getElementById('play');
+      p.href = 'https://play.google.com/store/apps/details?id=com.devlicius.puentazo'; p.hidden = false;
+      document.getElementById('play-soon').hidden = true;
+    }
+
+    function render(lang) {
+      const t = T[lang];
+      document.documentElement.lang = lang;
+      document.title = t.title;
+      document.querySelectorAll('[data-i18n]').forEach(el => { el.textContent = t[el.dataset.i18n]; });
+      document.querySelectorAll('[data-i18n-html]').forEach(el => { el.innerHTML = t[el.dataset.i18nHtml]; });
+      const card = (title, text, tag, plan) => {
+        const d = document.createElement('div');
+        d.className = 'card' + (plan ? ' plan' : '');
+        if (!plan) d.append(document.createElement('i'));
+        const b = document.createElement('b'); b.textContent = title;
+        const s = document.createElement('span'); s.textContent = text;
+        d.append(b, s);
+        if (plan && tag) { const g = document.createElement('div'); g.className = 'tag'; g.textContent = tag; d.append(g); }
+        return d;
+      };
+      document.getElementById('features').replaceChildren(...t.features.map(([a, b]) => card(a, b)));
+      document.getElementById('plans').replaceChildren(...t.plans.map(([a, b, c]) => card(a, b, c, true)));
+      document.querySelectorAll('[data-link]').forEach(a => { a.href = BASE + LINKS[a.dataset.link] + '?lang=' + lang; });
+      document.querySelectorAll('[data-shot]').forEach(img => { img.src = `img/${lang}_${img.dataset.shot}.jpg`; img.alt = t.heroTitle.replace(/<[^>]+>/g, ''); });
+      document.querySelectorAll('[data-set-lang]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.setLang === lang)));
+    }
+    const asked = new URLSearchParams(location.search).get('lang');
+    const nav = (navigator.language || 'es').slice(0, 2);
+    let lang = T[asked] ? asked : (['es', 'ca', 'eu', 'gl'].includes(nav) ? 'es' : 'en');
+    document.querySelectorAll('[data-set-lang]').forEach(b => b.addEventListener('click', () => {
+      lang = b.dataset.setLang; render(lang);
+      history.replaceState(null, '', '?lang=' + lang);
+    }));
+    render(lang);
+  </script>
+</body>
+</html>
