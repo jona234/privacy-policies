@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Términos de Uso — ¿LO MANDO?</title>
+  <link rel="icon" type="image/png" href="lomando/img/icon.png">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --accent: #5B3FD6;
+      --accent-light: #B9A8FF;
+      --header-bg: #1D1838;
+      --bg: #F8F6FF;
+      --intro-bg: #ECE7FF;
+    }
+
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: #2c2c2c;
+      line-height: 1.7;
+    }
+
+    header {
+      background: var(--header-bg);
+      padding: 24px 32px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .logo-icon {
+      font-size: 28px;
+    }
+
+    .logo-text {
+      color: var(--accent-light);
+      font-size: 22px;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+
+    .logo-sub {
+      color: #aaa;
+      font-size: 13px;
+      margin-top: 2px;
+    }
+
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 40px 24px 80px;
+    }
+
+    .page-title {
+      font-size: 28px;
+      font-weight: 700;
+      color: #1e1e1e;
+      margin-bottom: 4px;
+    }
+
+    .updated {
+      font-size: 13px;
+      color: #999;
+      margin-bottom: 28px;
+      padding-bottom: 20px;
+      border-bottom: 2px solid var(--accent);
+      display: inline-block;
+    }
+
+    .intro-card {
+      background: var(--intro-bg);
+      border-left: 4px solid var(--accent);
+      border-radius: 10px;
+      padding: 20px 24px;
+      margin-bottom: 36px;
+      font-size: 15px;
+      color: #444;
+    }
+
+    .intro-card strong {
+      color: #1e1e1e;
+    }
+
+    section {
+      margin-bottom: 32px;
+    }
+
+    h2 {
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 12px;
+      padding: 22px 26px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+      font-size: 15px;
+      color: #444;
+    }
+
+    .card p { margin-bottom: 10px; }
+    .card p:last-child { margin-bottom: 0; }
+
+    .card p strong { color: #1e1e1e; }
+
+    .badge-none {
+      display: inline-block;
+      background: #e8f5e9;
+      color: #2e7d32;
+      font-weight: 700;
+      font-size: 13px;
+      padding: 3px 12px;
+      border-radius: 20px;
+      margin-bottom: 10px;
+    }
+
+    .permission-item {
+      display: flex;
+      gap: 12px;
+      padding: 12px 0;
+      border-bottom: 1px solid #f0f0f0;
+    }
+
+    .permission-item:first-child {
+      padding-top: 0;
+    }
+
+    .permission-item:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .permission-icon {
+      font-size: 20px;
+      flex-shrink: 0;
+      width: 28px;
+      text-align: center;
+    }
+
+    .permission-text strong {
+      display: block;
+      color: #1e1e1e;
+      font-size: 14px;
+      margin-bottom: 2px;
+    }
+
+    .permission-text span {
+      font-size: 13px;
+      color: #666;
+    }
+
+    .no-track {
+      background: #f0faf0;
+      border-radius: 8px;
+      padding: 14px 18px;
+      margin-top: 16px;
+      font-size: 13px;
+      color: #444;
+      border-left: 3px solid #4caf50;
+    }
+
+    .contact-box {
+      background: var(--header-bg);
+      border-radius: 12px;
+      padding: 28px;
+      text-align: center;
+      margin-top: 40px;
+    }
+
+    .contact-box p {
+      color: #aaa;
+      font-size: 14px;
+      margin-bottom: 8px;
+    }
+
+    .contact-box a {
+      color: var(--accent-light);
+      font-size: 16px;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .contact-box a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      padding: 24px;
+      font-size: 12px;
+      color: #aaa;
+      background: var(--header-bg);
+    }
+
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    @media (max-width: 600px) {
+      .container { padding: 24px 16px 60px; }
+      .page-title { font-size: 22px; }
+      header { padding: 16px 20px; }
+    }
+  
+    .card ul { padding-left: 20px; margin-bottom: 10px; }
+    .card li { margin-bottom: 8px; }
+    .lang-switch { margin-left: auto; font-size: 14px; }
+    .lang-switch a { color: var(--accent-light); padding: 6px; }
+    .lang-switch a[aria-current] { color: #fff; font-weight: 700; }
+    .contact-box p a { font-size: 14px; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo-icon">🚦</div>
+  <div>
+    <div class="logo-text">¿LO MANDO?</div>
+    <div class="logo-sub" id="sub">Términos de Uso</div>
+  </div>
+  <nav class="lang-switch" aria-label="Idioma / Language"><a href="?lang=es" lang="es">Español</a> <a href="?lang=en" lang="en">English</a></nav>
+</header>
+
+<div class="container" lang="es" data-lang="es">
+  <h1 class="page-title">Términos de Uso</h1>
+  <span class="updated">Última actualización: diciembre de 2026</span>
+
+  <div class="intro-card">Al usar ¿LO MANDO? aceptas estos términos. Léelos junto con la Política de Privacidad, que explica qué ocurre con los mensajes que pegas.</div>
+
+  <section>
+    <h2>El servicio</h2>
+    <div class="card">
+      <p>¿LO MANDO? analiza un mensaje que tú pegas y responde con un veredicto humorístico, un nivel de necesidad y, si lo pides, otra versión del texto. No necesita cuenta. Sí necesita conexión a internet.</p>
+      <p>La app está dirigida a mayores de 18 años.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Son resultados de una inteligencia artificial</h2>
+    <div class="card">
+      <p>Las respuestas las genera automáticamente una inteligencia artificial. <strong>Pueden ser incorrectas, incompletas o no encajar con tu situación</strong>, y están pensadas para entretener. No son consejo psicológico, sentimental, laboral, médico ni legal.</p>
+      <p>Tú decides si envías un mensaje y eres responsable de lo que envías. Si una respuesta te parece inadecuada, puedes denunciarla desde la propia app.</p>
+      <p>Si tú u otra persona estáis en peligro, contacta con los servicios de emergencia de tu país. La app no es un servicio de ayuda.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Uso gratuito y anuncios</h2>
+    <div class="card">
+      <p>La versión gratuita incluye un número limitado de análisis al día y muestra anuncios de Google AdMob. Puedes ver vídeos con recompensa para conseguir más análisis o pedir otra versión de un mensaje. Los límites pueden cambiar.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Suscripción «Sin anuncios»</h2>
+    <div class="card">
+      <p>La suscripción mensual quita los anuncios y el límite diario de análisis. Para evitar abusos se mantiene un límite técnico de peticiones por minuto.</p>
+      <ul><li><strong>Precio:</strong> se muestra en la pantalla de compra antes de confirmar y puede variar según el país.</li><li><strong>Pago:</strong> lo cobra tu cuenta de App Store o Google Play al confirmar la compra.</li><li><strong>Renovación automática:</strong> se renueva cada mes salvo que la canceles al menos 24 horas antes de que termine el periodo en curso.</li><li><strong>Cancelación:</strong> desde los ajustes de suscripciones de tu cuenta de App Store o Google Play. Conservas el acceso hasta el final del periodo pagado. Desinstalar la app no cancela la suscripción.</li><li><strong>Reembolsos:</strong> los gestionan Apple o Google según sus políticas, sin perjuicio de los derechos que te reconozca la ley.</li><li><strong>Restaurar compras:</strong> si cambias de móvil con la misma cuenta de la tienda, recupera el acceso con «Restaurar compras».</li></ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Uso aceptable</h2>
+    <div class="card">
+      <p>No uses la app para acosar, amenazar, engañar o dañar a nadie, ni para infringir la ley. No pegues datos personales de otras personas sin tener derecho a hacerlo. No intentes saltarte los límites, sobrecargar el servicio ni acceder a él por medios distintos de la app.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Tus textos</h2>
+    <div class="card">
+      <p>Los mensajes que pegas siguen siendo tuyos. Solo nos permites procesarlos, con ayuda de nuestros proveedores, para darte la respuesta. Puedes usar libremente las versiones que te propone la app.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Disponibilidad y responsabilidad</h2>
+    <div class="card">
+      <p>Intentamos que el servicio funcione siempre, pero depende de terceros y puede interrumpirse, cambiar o dejar de ofrecerse. En la medida que permita la ley, no respondemos de los daños derivados de las decisiones que tomes a partir de un resultado ni de la falta de disponibilidad del servicio. Nada de esto limita los derechos irrenunciables que tienes como consumidor.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Cambios y ley aplicable</h2>
+    <div class="card">
+      <p>Podemos actualizar estos términos y publicaremos la versión vigente en esta misma dirección, con su fecha. Se rigen por la ley española, sin perjuicio de la protección que te dé la normativa de consumo de tu país de residencia.</p>
+    </div>
+  </section>
+
+  <div class="contact-box">
+    <p>¿Tienes alguna duda?</p>
+    <a href="mailto:devlicius.online@gmail.com">devlicius.online@gmail.com</a>
+    <p style="margin-top:14px">También puedes consultar la <a href="lomando.html?lang=es">Política de Privacidad</a>.</p>
+  </div>
+</div>
+
+<div class="container" lang="en" data-lang="en" hidden>
+  <h1 class="page-title">Terms of Use</h1>
+  <span class="updated">Last updated: December 2026</span>
+
+  <div class="intro-card">By using ¿LO MANDO? you accept these terms. Read them together with the Privacy Policy, which explains what happens to the messages you paste.</div>
+
+  <section>
+    <h2>The service</h2>
+    <div class="card">
+      <p>¿LO MANDO? analyses a message that you paste and replies with a humorous verdict, a neediness score and, if you ask for it, another version of the text. It needs no account. It does need an internet connection.</p>
+      <p>The app is intended for people aged 18 and over.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Results come from artificial intelligence</h2>
+    <div class="card">
+      <p>Answers are generated automatically by artificial intelligence. <strong>They may be wrong, incomplete or unsuited to your situation</strong>, and they are meant to entertain. They are not psychological, relationship, employment, medical or legal advice.</p>
+      <p>You decide whether to send a message and you are responsible for what you send. If an answer seems inappropriate, you can report it from within the app.</p>
+      <p>If you or someone else is in danger, contact the emergency services in your country. The app is not a support service.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Free use and ads</h2>
+    <div class="card">
+      <p>The free version includes a limited number of analyses per day and shows Google AdMob ads. You can watch rewarded videos to get more analyses or to request another version of a message. Limits may change.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>"No ads" subscription</h2>
+    <div class="card">
+      <p>The monthly subscription removes ads and the daily analysis limit. A technical limit on requests per minute still applies to prevent abuse.</p>
+      <ul><li><strong>Price:</strong> shown on the purchase screen before you confirm; it may vary by country.</li><li><strong>Payment:</strong> charged to your App Store or Google Play account when you confirm the purchase.</li><li><strong>Auto-renewal:</strong> it renews every month unless you cancel at least 24 hours before the end of the current period.</li><li><strong>Cancellation:</strong> from the subscription settings of your App Store or Google Play account. You keep access until the end of the paid period. Uninstalling the app does not cancel the subscription.</li><li><strong>Refunds:</strong> handled by Apple or Google under their policies, without prejudice to your legal rights.</li><li><strong>Restoring purchases:</strong> if you change phones with the same store account, recover access with "Restore purchases".</li></ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Acceptable use</h2>
+    <div class="card">
+      <p>Don't use the app to harass, threaten, deceive or harm anyone, or to break the law. Don't paste other people's personal data unless you are entitled to. Don't try to bypass the limits, overload the service or access it by means other than the app.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Your texts</h2>
+    <div class="card">
+      <p>The messages you paste remain yours. You only allow us to process them, with the help of our providers, to give you the answer. You may freely use the versions the app suggests.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Availability and liability</h2>
+    <div class="card">
+      <p>We try to keep the service running, but it depends on third parties and may be interrupted, changed or discontinued. To the extent permitted by law, we are not liable for damage arising from decisions you make based on a result or from the service being unavailable. None of this limits your mandatory consumer rights.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Changes and governing law</h2>
+    <div class="card">
+      <p>We may update these terms and will publish the current version at this same address, with its date. They are governed by Spanish law, without prejudice to the protection given by the consumer rules of your country of residence.</p>
+    </div>
+  </section>
+
+  <div class="contact-box">
+    <p>Any questions?</p>
+    <a href="mailto:devlicius.online@gmail.com">devlicius.online@gmail.com</a>
+    <p style="margin-top:14px">You can also read the <a href="lomando.html?lang=en">Privacy Policy</a>.</p>
+  </div>
+</div>
+
+<footer>© 2026 ¿LO MANDO? · Jonatan Ortega González · España</footer>
+
+<script>
+  // Mismo criterio que la web de la app: ?lang manda; si no, el idioma del navegador.
+  const asked = new URLSearchParams(location.search).get('lang');
+  const lang = ['es', 'en'].includes(asked) ? asked : (['es', 'ca', 'eu', 'gl'].includes((navigator.language || 'es').slice(0, 2)) ? 'es' : 'en');
+  document.documentElement.lang = lang;
+  document.querySelectorAll('[data-lang]').forEach(el => { el.hidden = el.dataset.lang !== lang; });
+  const title = document.querySelector('[data-lang="' + lang + '"] h1').textContent;
+  document.getElementById('sub').textContent = title;
+  document.title = title + ' — ¿LO MANDO?';
+  document.querySelector('.lang-switch [lang="' + lang + '"]').setAttribute('aria-current', 'true');
+</script>
+</body>
+</html>
