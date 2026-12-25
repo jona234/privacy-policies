@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>¿LO MANDO? · Piénsalo antes de enviarlo</title>
-  <meta name="description" content="Pega el mensaje que estás a punto de enviar y ¿LO MANDO? te dice con humor si lo mandas, esperas o lo borras. Sin cuenta.">
+  <title>¿Lo mando? · Piénsalo antes de enviarlo</title>
+  <meta name="description" content="Pega el mensaje que estás a punto de enviar y ¿Lo mando? te dice con humor si lo mandas, esperas o lo borras. Sin cuenta.">
   <link rel="icon" type="image/png" href="img/icon.png">
   <style>
     /* Violeta de la app; el degradado del titular va del violeta al rojo del veredicto. */
@@ -72,7 +72,7 @@
 <body>
   <div class="wrap">
     <header>
-      <a class="brand" href="./"><img src="img/icon.png" alt=""><b>¿LO <span>MANDO</span>?</b></a>
+      <a class="brand" href="./"><img src="img/icon.png" alt=""><b>¿Lo <span>mando</span>?</b></a>
       <div class="langs" role="group" aria-label="Idioma / Language">
         <button type="button" data-set-lang="es">ES</button>
         <button type="button" data-set-lang="en">EN</button>
@@ -148,7 +148,7 @@
 
     const T = {
       es: {
-        title: '¿LO MANDO? · Piénsalo antes de enviarlo',
+        title: '¿Lo mando? · Piénsalo antes de enviarlo',
         heroTitle: 'Antes de enviarlo, <em>pregunta si lo mandas</em>',
         heroText: 'Pega el mensaje que estás a punto de enviar, di a quién va y descubre en segundos si lo mandas, esperas o lo borras. Con humor, sin rodeos y sin cuenta.',
         soon: '· próximamente',
@@ -157,14 +157,14 @@
           ['Un veredicto claro', 'Mándalo, espera o no lo mandes. Con un titular con gracia y el motivo.'],
           ['Lo que transmite de verdad', 'Seco, necesitado, perfecto, red flag, divertido, romántico, borde, celoso… o directamente para borrar.'],
           ['Tu nivel de necesidad', 'De 0 a 100. A veces duele, pero mejor saberlo antes de enviar.'],
-          ['Hazlo mejor', 'Pide otra versión del mensaje y cópiala.'],
+          ['Qué escribir en su lugar', 'Te recomienda un mensaje mejor, listo para copiar con un botón.'],
           ['Según a quién escribas', 'Tu ligue, tu pareja, el trabajo, amigos, familia u otra persona: no se juzga igual.'],
           ['Comparte el resultado', 'Una imagen con tu veredicto para enseñársela a tus amigos. Tu mensaje nunca aparece en ella.'],
         ],
         plansTitle: 'Planes',
         plans: [
-          ['Gratis', '5 análisis al día, con anuncios. Viendo un vídeo consigues 3 más, y otro te da una versión mejorada.', ''],
-          ['Sin anuncios · 2,99 €/mes', 'Sin anuncios, hasta 100 usos al día entre análisis y versiones mejoradas, y sin ver vídeos.', 'Suscripción mensual'],
+          ['Gratis', '5 análisis al día, con anuncios. Incluye un mensaje recomendado al día. Viendo vídeos consigues más.', ''],
+          ['Sin anuncios · 2,99 €/mes', 'Sin anuncios, hasta 100 usos al día entre análisis y mensajes recomendados, y sin ver vídeos.', 'Suscripción mensual'],
         ],
         plansNote: 'La suscripción se renueva cada mes y se cancela cuando quieras desde tu cuenta del App Store o Google Play. Los precios pueden variar según el país.',
         privacyTitle: 'Qué pasa con tu mensaje',
@@ -174,7 +174,7 @@
         country: 'España',
       },
       en: {
-        title: '¿LO MANDO? · Think before you send',
+        title: '¿Lo mando? · Think before you send',
         heroTitle: 'Before you hit send, <em>ask if you should</em>',
         heroText: 'Paste the message you\'re about to send, say who it\'s for and find out in seconds whether to send it, wait or delete it. Funny, blunt and with no account.',
         soon: '· coming soon',
@@ -183,14 +183,14 @@
           ['A clear verdict', 'Send it, wait or don\'t send it. With a witty headline and the reason.'],
           ['What it really says', 'Dry, needy, perfect, red flag, funny, romantic, rude, jealous… or one to delete right away.'],
           ['Your neediness score', 'From 0 to 100. It can sting, but better to know before you send.'],
-          ['Make it better', 'Ask for another version of the message and copy it.'],
+          ['What to write instead', 'It recommends a better message, ready to copy with one tap.'],
           ['Depends who it\'s for', 'Your crush, your partner, work, friends, family or someone else: the bar isn\'t the same.'],
           ['Share the result', 'An image with your verdict to show your friends. Your message never appears in it.'],
         ],
         plansTitle: 'Plans',
         plans: [
-          ['Free', '5 analyses a day, with ads. Watch a video for 3 more, or another one for an improved version.', ''],
-          ['No ads · €2.99/month', 'No ads, up to 100 uses a day across analyses and improved versions, and no videos to watch.', 'Monthly subscription'],
+          ['Free', '5 analyses a day, with ads. Includes one recommended message a day. Watch videos to get more.', ''],
+          ['No ads · €2.99/month', 'No ads, up to 100 uses a day across analyses and recommended messages, and no videos to watch.', 'Monthly subscription'],
         ],
         plansNote: 'The subscription renews every month and you can cancel any time from your App Store or Google Play account. Prices may vary by country.',
         privacyTitle: 'What happens to your message',
@@ -209,7 +209,7 @@
     }
     if (PLAY_LIVE) {
       const p = document.getElementById('play');
-      p.href = 'https://play.google.com/store/apps/details?id=com.devlicius.lo_mando'; p.hidden = false;
+      p.href = 'https://play.google.com/store/apps/details?id=com.devlicius.lomando'; p.hidden = false;
       document.getElementById('play-soon').hidden = true;
     }
 
