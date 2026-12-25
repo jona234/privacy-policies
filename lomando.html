@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Política de Privacidad — ¿LO MANDO?</title>
+  <link rel="icon" type="image/png" href="lomando/img/icon.png">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --accent: #5B3FD6;
+      --accent-light: #B9A8FF;
+      --header-bg: #1D1838;
+      --bg: #F8F6FF;
+      --intro-bg: #ECE7FF;
+    }
+
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: #2c2c2c;
+      line-height: 1.7;
+    }
+
+    header {
+      background: var(--header-bg);
+      padding: 24px 32px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .logo-icon {
+      font-size: 28px;
+    }
+
+    .logo-text {
+      color: var(--accent-light);
+      font-size: 22px;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+
+    .logo-sub {
+      color: #aaa;
+      font-size: 13px;
+      margin-top: 2px;
+    }
+
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 40px 24px 80px;
+    }
+
+    .page-title {
+      font-size: 28px;
+      font-weight: 700;
+      color: #1e1e1e;
+      margin-bottom: 4px;
+    }
+
+    .updated {
+      font-size: 13px;
+      color: #999;
+      margin-bottom: 28px;
+      padding-bottom: 20px;
+      border-bottom: 2px solid var(--accent);
+      display: inline-block;
+    }
+
+    .intro-card {
+      background: var(--intro-bg);
+      border-left: 4px solid var(--accent);
+      border-radius: 10px;
+      padding: 20px 24px;
+      margin-bottom: 36px;
+      font-size: 15px;
+      color: #444;
+    }
+
+    .intro-card strong {
+      color: #1e1e1e;
+    }
+
+    section {
+      margin-bottom: 32px;
+    }
+
+    h2 {
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 12px;
+      padding: 22px 26px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+      font-size: 15px;
+      color: #444;
+    }
+
+    .card p { margin-bottom: 10px; }
+    .card p:last-child { margin-bottom: 0; }
+
+    .card p strong { color: #1e1e1e; }
+
+    .badge-none {
+      display: inline-block;
+      background: #e8f5e9;
+      color: #2e7d32;
+      font-weight: 700;
+      font-size: 13px;
+      padding: 3px 12px;
+      border-radius: 20px;
+      margin-bottom: 10px;
+    }
+
+    .permission-item {
+      display: flex;
+      gap: 12px;
+      padding: 12px 0;
+      border-bottom: 1px solid #f0f0f0;
+    }
+
+    .permission-item:first-child {
+      padding-top: 0;
+    }
+
+    .permission-item:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .permission-icon {
+      font-size: 20px;
+      flex-shrink: 0;
+      width: 28px;
+      text-align: center;
+    }
+
+    .permission-text strong {
+      display: block;
+      color: #1e1e1e;
+      font-size: 14px;
+      margin-bottom: 2px;
+    }
+
+    .permission-text span {
+      font-size: 13px;
+      color: #666;
+    }
+
+    .no-track {
+      background: #f0faf0;
+      border-radius: 8px;
+      padding: 14px 18px;
+      margin-top: 16px;
+      font-size: 13px;
+      color: #444;
+      border-left: 3px solid #4caf50;
+    }
+
+    .contact-box {
+      background: var(--header-bg);
+      border-radius: 12px;
+      padding: 28px;
+      text-align: center;
+      margin-top: 40px;
+    }
+
+    .contact-box p {
+      color: #aaa;
+      font-size: 14px;
+      margin-bottom: 8px;
+    }
+
+    .contact-box a {
+      color: var(--accent-light);
+      font-size: 16px;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .contact-box a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      padding: 24px;
+      font-size: 12px;
+      color: #aaa;
+      background: var(--header-bg);
+    }
+
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    @media (max-width: 600px) {
+      .container { padding: 24px 16px 60px; }
+      .page-title { font-size: 22px; }
+      header { padding: 16px 20px; }
+    }
+  
+    .card ul { padding-left: 20px; margin-bottom: 10px; }
+    .card li { margin-bottom: 8px; }
+    .lang-switch { margin-left: auto; font-size: 14px; }
+    .lang-switch a { color: var(--accent-light); padding: 6px; }
+    .lang-switch a[aria-current] { color: #fff; font-weight: 700; }
+    .contact-box p a { font-size: 14px; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo-icon">🚦</div>
+  <div>
+    <div class="logo-text">¿LO MANDO?</div>
+    <div class="logo-sub" id="sub">Política de Privacidad</div>
+  </div>
+  <nav class="lang-switch" aria-label="Idioma / Language"><a href="?lang=es" lang="es">Español</a> <a href="?lang=en" lang="en">English</a></nav>
+</header>
+
+<div class="container" lang="es" data-lang="es">
+  <h1 class="page-title">Política de Privacidad</h1>
+  <span class="updated">Última actualización: diciembre de 2026</span>
+
+  <div class="intro-card">¿LO MANDO? te dice con humor si deberías enviar un mensaje. Para hacerlo, el texto que pegas <strong>se envía a un servicio externo de inteligencia artificial</strong>, siempre con tu permiso previo. No necesitas cuenta y nosotros no guardamos tus mensajes. La app se financia con anuncios y una suscripción opcional para quitarlos.</div>
+
+  <section>
+    <h2>Responsable</h2>
+    <div class="card">
+      <p>Jonatan Ortega González (Dev-licius), España. Contacto: <a href="mailto:devlicius.online@gmail.com">devlicius.online@gmail.com</a>.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Tus mensajes y la inteligencia artificial</h2>
+    <div class="card">
+      <p>Cuando pides un análisis o una versión mejorada, la app envía cifrados <strong>el texto que has pegado, el tipo de destinatario que has elegido</strong> (por ejemplo, «trabajo») <strong>y el idioma de la app</strong>.</p>
+      <p><strong>Nuestro servidor (Cloudflare).</strong> Recibe la petición, la pasa a la inteligencia artificial y te devuelve la respuesta. No guarda el texto ni la respuesta, y no los registra.</p>
+      <p><strong>Anthropic (inteligencia artificial).</strong> Procesa el texto para generar la respuesta. Puede conservarlo durante un tiempo limitado, por ejemplo por seguridad, según sus propias condiciones. Más información en su <a href="https://www.anthropic.com/legal/privacy">política de privacidad</a>.</p>
+      <p>La app te pide permiso antes del primer envío y puedes retirarlo en Ajustes. Sin ese permiso no se envía nada, pero tampoco se puede analizar el mensaje.</p>
+      <p><strong>No pegues datos que no quieras compartir</strong>, como contraseñas, datos bancarios o de salud, ni datos que identifiquen a otras personas.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Límite de peticiones</h2>
+    <div class="card">
+      <p>La app crea un identificador aleatorio al instalarse y lo envía con cada petición. Con él contamos las peticiones del día; el servidor borra ese recuento al terminar la jornada. Solo sirve para evitar abusos del servicio: no contiene tu nombre ni procede de tu dispositivo. Como cualquier servicio de internet, Cloudflare recibe también tu dirección IP.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Denunciar una respuesta</h2>
+    <div class="card">
+      <p>Si denuncias una respuesta de la inteligencia artificial, recibimos esa respuesta, el motivo y el idioma. No recibimos tu mensaje original, aunque una versión mejorada puede contener partes de él. Guardamos las denuncias un máximo de 90 días para revisar y mejorar el servicio.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Lo que se queda en tu móvil</h2>
+    <div class="card">
+      <p>Tus ajustes, el número de análisis del día y los últimos resultados se guardan solo en tu dispositivo. Junto a cada resultado se guarda una huella cifrada del mensaje, nunca su texto. Se borran al desinstalar la app o eliminar sus datos.</p>
+      <p>La imagen para compartir se crea en tu móvil, no incluye tu mensaje original y solo sale de él si tú la compartes.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Anuncios y suscripción</h2>
+    <div class="card">
+      <p><strong>Google AdMob (anuncios).</strong> La app muestra anuncios a pantalla completa y vídeos con recompensa que tú decides ver. AdMob puede tratar el identificador de publicidad, la dirección IP y la ubicación aproximada que se deduce de ella, tu interacción con los anuncios y datos técnicos. Tu mensaje nunca se envía a AdMob. En el Espacio Económico Europeo, el Reino Unido y Suiza te pedimos antes tu consentimiento, y puedes cambiarlo en Ajustes. En iPhone, el sistema te pregunta además si permites el rastreo. Más información en <a href="https://policies.google.com/technologies/partner-sites">cómo usa Google los datos</a>.</p>
+      <p><strong>RevenueCat (suscripción).</strong> Gestiona el estado de la suscripción con un identificador anónimo y el historial de compra. El pago lo hace tu cuenta de App Store o Google Play: nosotros no recibimos los datos de tu tarjeta. Más información en su <a href="https://www.revenuecat.com/privacy">política de privacidad</a>.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Para qué y con qué base legal</h2>
+    <div class="card">
+      <ul><li><strong>Analizar tu mensaje:</strong> tu consentimiento.</li><li><strong>Gestionar la suscripción:</strong> la ejecución del contrato.</li><li><strong>Anuncios:</strong> tu consentimiento donde la ley lo exige.</li><li><strong>Evitar abusos y revisar denuncias:</strong> nuestro interés legítimo en mantener un servicio seguro.</li></ul>
+      <p>No vendemos tus mensajes ni los usamos para publicidad. Los resultados son entretenimiento y no producen ningún efecto legal sobre ti.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Transferencias internacionales</h2>
+    <div class="card">
+      <p>Cloudflare, Anthropic, Google y RevenueCat pueden tratar datos en Estados Unidos y en otros países fuera del Espacio Económico Europeo, con las garantías previstas en sus condiciones de tratamiento de datos.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Tus derechos</h2>
+    <div class="card">
+      <p>Puedes pedir acceso, rectificación, supresión, limitación, oposición o portabilidad de tus datos, y retirar tu consentimiento en cualquier momento, escribiendo a <a href="mailto:devlicius.online@gmail.com">devlicius.online@gmail.com</a>. Como no hay cuentas ni guardamos tus mensajes, normalmente no tendremos datos que podamos relacionar contigo.</p>
+      <p>También puedes reclamar ante la <a href="https://www.aepd.es">Agencia Española de Protección de Datos</a>.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Menores</h2>
+    <div class="card">
+      <p>¿LO MANDO? está dirigida a mayores de 18 años. Si crees que un menor nos ha facilitado algún dato, escríbenos y lo eliminaremos.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Eliminar tus datos</h2>
+    <div class="card">
+      <p>Desinstala la app para borrar lo que guarda en tu móvil. <strong>Desinstalarla no cancela la suscripción</strong>: hazlo desde tu cuenta de App Store o Google Play.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Cambios en esta política</h2>
+    <div class="card">
+      <p>Publicaremos la versión vigente en esta misma dirección, con su fecha. Si cambia de forma importante lo que hacemos con tus mensajes, te lo diremos en la app.</p>
+    </div>
+  </section>
+
+  <div class="contact-box">
+    <p>¿Tienes alguna duda?</p>
+    <a href="mailto:devlicius.online@gmail.com">devlicius.online@gmail.com</a>
+    <p style="margin-top:14px">También puedes consultar los <a href="lomando-terminos.html?lang=es">Términos de Uso</a>.</p>
+  </div>
+</div>
+
+<div class="container" lang="en" data-lang="en" hidden>
+  <h1 class="page-title">Privacy Policy</h1>
+  <span class="updated">Last updated: December 2026</span>
+
+  <div class="intro-card">¿LO MANDO? tells you, with humour, whether you should send a message. To do that, the text you paste <strong>is sent to an external artificial intelligence service</strong>, always with your prior permission. You don't need an account and we don't store your messages. The app is funded by ads and an optional subscription that removes them.</div>
+
+  <section>
+    <h2>Data controller</h2>
+    <div class="card">
+      <p>Jonatan Ortega González (Dev-licius), Spain. Contact: <a href="mailto:devlicius.online@gmail.com">devlicius.online@gmail.com</a>.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Your messages and artificial intelligence</h2>
+    <div class="card">
+      <p>When you ask for an analysis or an improved version, the app sends, encrypted, <strong>the text you pasted, the type of recipient you chose</strong> (for example, "work") <strong>and the app language</strong>.</p>
+      <p><strong>Our server (Cloudflare).</strong> It receives the request, passes it to the artificial intelligence and returns the answer. It does not store or log the text or the answer.</p>
+      <p><strong>Anthropic (artificial intelligence).</strong> It processes the text to generate the answer. It may keep it for a limited time, for example for safety reasons, under its own terms. See its <a href="https://www.anthropic.com/legal/privacy">privacy policy</a>.</p>
+      <p>The app asks for permission before the first message is sent, and you can withdraw it in Settings. Without that permission nothing is sent, but the message can't be analysed either.</p>
+      <p><strong>Don't paste anything you don't want to share</strong>, such as passwords, bank or health details, or information that identifies other people.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Request limits</h2>
+    <div class="card">
+      <p>The app creates a random identifier when installed and sends it with each request. We use it to count the requests made each day; the server deletes that count when the day ends. It is only used to prevent abuse: it doesn't contain your name and isn't derived from your device. Like any internet service, Cloudflare also receives your IP address.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Reporting an answer</h2>
+    <div class="card">
+      <p>If you report an answer from the artificial intelligence, we receive that answer, the reason and the language. We don't receive your original message, although an improved version may contain parts of it. We keep reports for up to 90 days to review and improve the service.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>What stays on your phone</h2>
+    <div class="card">
+      <p>Your settings, the number of analyses for the day and your latest results are stored only on your device. Each result is stored with a cryptographic fingerprint of the message, never its text. They are deleted when you uninstall the app or clear its data.</p>
+      <p>The shareable image is created on your phone, doesn't include your original message and only leaves your phone if you share it.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Ads and subscription</h2>
+    <div class="card">
+      <p><strong>Google AdMob (ads).</strong> The app shows full-screen ads and rewarded videos that you choose to watch. AdMob may process the advertising identifier, the IP address and the approximate location derived from it, your interaction with ads and technical data. Your message is never sent to AdMob. In the European Economic Area, the United Kingdom and Switzerland we ask for your consent first, and you can change it in Settings. On iPhone, the system also asks whether you allow tracking. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses data</a>.</p>
+      <p><strong>RevenueCat (subscription).</strong> It manages the subscription status using an anonymous identifier and the purchase history. Payment is made through your App Store or Google Play account: we never receive your card details. See its <a href="https://www.revenuecat.com/privacy">privacy policy</a>.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Purposes and legal basis</h2>
+    <div class="card">
+      <ul><li><strong>Analysing your message:</strong> your consent.</li><li><strong>Managing the subscription:</strong> performance of the contract.</li><li><strong>Ads:</strong> your consent where the law requires it.</li><li><strong>Preventing abuse and reviewing reports:</strong> our legitimate interest in keeping the service safe.</li></ul>
+      <p>We don't sell your messages or use them for advertising. Results are entertainment and have no legal effect on you.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>International transfers</h2>
+    <div class="card">
+      <p>Cloudflare, Anthropic, Google and RevenueCat may process data in the United States and other countries outside the European Economic Area, under the safeguards set out in their data processing terms.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Your rights</h2>
+    <div class="card">
+      <p>You can request access, rectification, erasure, restriction, objection or portability of your data, and withdraw your consent at any time, by writing to <a href="mailto:devlicius.online@gmail.com">devlicius.online@gmail.com</a>. As there are no accounts and we don't store your messages, we will usually hold no data that we can link to you.</p>
+      <p>You can also lodge a complaint with your data protection authority; in Spain, the <a href="https://www.aepd.es">Agencia Española de Protección de Datos</a>.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Children</h2>
+    <div class="card">
+      <p>¿LO MANDO? is intended for people aged 18 and over. If you believe a minor has given us any data, write to us and we will delete it.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Deleting your data</h2>
+    <div class="card">
+      <p>Uninstall the app to delete what it stores on your phone. <strong>Uninstalling does not cancel the subscription</strong>: do that from your App Store or Google Play account.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Changes to this policy</h2>
+    <div class="card">
+      <p>We will publish the current version at this same address, with its date. If what we do with your messages changes significantly, we will tell you in the app.</p>
+    </div>
+  </section>
+
+  <div class="contact-box">
+    <p>Any questions?</p>
+    <a href="mailto:devlicius.online@gmail.com">devlicius.online@gmail.com</a>
+    <p style="margin-top:14px">You can also read the <a href="lomando-terminos.html?lang=en">Terms of Use</a>.</p>
+  </div>
+</div>
+
+<footer>© 2026 ¿LO MANDO? · Jonatan Ortega González · España</footer>
+
+<script>
+  // Mismo criterio que la web de la app: ?lang manda; si no, el idioma del navegador.
+  const asked = new URLSearchParams(location.search).get('lang');
+  const lang = ['es', 'en'].includes(asked) ? asked : (['es', 'ca', 'eu', 'gl'].includes((navigator.language || 'es').slice(0, 2)) ? 'es' : 'en');
+  document.documentElement.lang = lang;
+  document.querySelectorAll('[data-lang]').forEach(el => { el.hidden = el.dataset.lang !== lang; });
+  const title = document.querySelector('[data-lang="' + lang + '"] h1').textContent;
+  document.getElementById('sub').textContent = title;
+  document.title = title + ' — ¿LO MANDO?';
+  document.querySelector('.lang-switch [lang="' + lang + '"]').setAttribute('aria-current', 'true');
+</script>
+</body>
+</html>
