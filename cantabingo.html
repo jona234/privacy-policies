@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Política de Privacidad — Cantabingo</title>
+  <link rel="icon" type="image/png" href="cantabingo/img/icon.png">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --accent: #2B3FC4;
+      --accent-light: #9AA8FF;
+      --header-bg: #12163A;
+      --bg: #F3F4FC;
+      --intro-bg: #DDE2FF;
+    }
+
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: #2c2c2c;
+      line-height: 1.7;
+    }
+
+    header {
+      background: var(--header-bg);
+      padding: 24px 32px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .logo-icon {
+      font-size: 28px;
+    }
+
+    .logo-text {
+      color: var(--accent-light);
+      font-size: 22px;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+
+    .logo-sub {
+      color: #aaa;
+      font-size: 13px;
+      margin-top: 2px;
+    }
+
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 40px 24px 80px;
+    }
+
+    .page-title {
+      font-size: 28px;
+      font-weight: 700;
+      color: #1e1e1e;
+      margin-bottom: 4px;
+    }
+
+    .updated {
+      font-size: 13px;
+      color: #999;
+      margin-bottom: 28px;
+      padding-bottom: 20px;
+      border-bottom: 2px solid var(--accent);
+      display: inline-block;
+    }
+
+    .intro-card {
+      background: var(--intro-bg);
+      border-left: 4px solid var(--accent);
+      border-radius: 10px;
+      padding: 20px 24px;
+      margin-bottom: 36px;
+      font-size: 15px;
+      color: #444;
+    }
+
+    .intro-card strong {
+      color: #1e1e1e;
+    }
+
+    section {
+      margin-bottom: 32px;
+    }
+
+    h2 {
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 12px;
+      padding: 22px 26px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+      font-size: 15px;
+      color: #444;
+    }
+
+    .card p { margin-bottom: 10px; }
+    .card p:last-child { margin-bottom: 0; }
+
+    .card p strong { color: #1e1e1e; }
+
+    .badge-none {
+      display: inline-block;
+      background: #e8f5e9;
+      color: #2e7d32;
+      font-weight: 700;
+      font-size: 13px;
+      padding: 3px 12px;
+      border-radius: 20px;
+      margin-bottom: 10px;
+    }
+
+    .permission-item {
+      display: flex;
+      gap: 12px;
+      padding: 12px 0;
+      border-bottom: 1px solid #f0f0f0;
+    }
+
+    .permission-item:first-child {
+      padding-top: 0;
+    }
+
+    .permission-item:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .permission-icon {
+      font-size: 20px;
+      flex-shrink: 0;
+      width: 28px;
+      text-align: center;
+    }
+
+    .permission-text strong {
+      display: block;
+      color: #1e1e1e;
+      font-size: 14px;
+      margin-bottom: 2px;
+    }
+
+    .permission-text span {
+      font-size: 13px;
+      color: #666;
+    }
+
+    .no-track {
+      background: #f0faf0;
+      border-radius: 8px;
+      padding: 14px 18px;
+      margin-top: 16px;
+      font-size: 13px;
+      color: #444;
+      border-left: 3px solid #4caf50;
+    }
+
+    .contact-box {
+      background: var(--header-bg);
+      border-radius: 12px;
+      padding: 28px;
+      text-align: center;
+      margin-top: 40px;
+    }
+
+    .contact-box p {
+      color: #aaa;
+      font-size: 14px;
+      margin-bottom: 8px;
+    }
+
+    .contact-box a {
+      color: var(--accent-light);
+      font-size: 16px;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .contact-box a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      padding: 24px;
+      font-size: 12px;
+      color: #aaa;
+      background: var(--header-bg);
+    }
+
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    @media (max-width: 600px) {
+      .container { padding: 24px 16px 60px; }
+      .page-title { font-size: 22px; }
+      header { padding: 16px 20px; }
+    }
+  </style></head>
+<body>
+
+<header>
+  <div class="logo-icon">🎱</div>
+  <div>
+    <div class="logo-text">CANTABINGO</div>
+    <div class="logo-sub">Política de Privacidad</div>
+  </div>
+</header>
+
+<div class="container">
+  <h1 class="page-title">Política de Privacidad</h1>
+  <span class="updated">Última actualización: diciembre de 2026</span>
+
+  <div class="intro-card">Cantabingo es un bingo familiar, sin dinero. Tus partidas, tus cartones y tus motes se guardan <strong>solo en tu dispositivo</strong>. No hay registro ni servidores nuestros. La app se financia con anuncios y una compra única opcional para quitarlos; aquí explicamos qué implica eso.<br><br><em>English summary: Cantabingo is a family bingo game with no money involved. Your games, tickets and nicknames stay on your device; we have no servers and never receive them. The camera is only used to read the QR on tickets, on the device itself. Players can open their tickets on a static web page hosted on GitHub Pages, which has no cookies or analytics. The app shows Google AdMob ads (with a consent form where required) and offers an optional one-time purchase to remove them through RevenueCat. To delete your data, uninstall the app. Contact: devlicius.online@gmail.com</em></div>
+
+  <section>
+    <h2>Datos que recopilamos nosotros</h2>
+    <div class="card">
+      <span class="badge-none">Ninguno</span>
+      <p>La app no pide registro. La partida en curso, los cartones que imprimes o repartes, los motes que escribes y tus ajustes se quedan <strong>en tu dispositivo</strong>. Si tienes activada la copia de seguridad del móvil, el sistema (Google o Apple) puede incluirlos en tu copia personal; nosotros no tenemos acceso a ella.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Cámara</h2>
+    <div class="card">
+      <p>Es opcional y solo se usa para leer el QR de un cartón. La imagen se analiza en el propio móvil: no se guarda ni se envía. También puedes escribir el número a mano.</p>
+      <p>En Android, el lector es <strong>Google ML Kit</strong>, que puede enviar a Google datos técnicos de funcionamiento (modelo del dispositivo, versión y rendimiento), nunca las imágenes. Más información en las <a href="https://developers.google.com/ml-kit/terms">condiciones de ML Kit</a>.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Voz</h2>
+    <div class="card">
+      <p>Los números los canta la voz instalada en tu móvil. El texto que se lee, incluidos tus motes, lo procesa el servicio de voz que tengas elegido en el sistema, y se le aplica su propia política.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Cartones en el móvil de los jugadores</h2>
+    <div class="card">
+      <p>Al escanear el QR se abre una página web fija alojada en <strong>GitHub Pages</strong>. No tiene cookies, anuncios ni analítica. Los números de los cartones van en la parte de la dirección que el navegador no envía al servidor, y las marcas y el idioma se guardan solo en el navegador del jugador.</p>
+      <p>Como en cualquier web, GitHub puede registrar la dirección IP de quien la visita por seguridad. Más información en la <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">política de GitHub</a>.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Datos que gestionan nuestros proveedores</h2>
+    <div class="card">
+      <p><strong>Google AdMob (anuncios).</strong> La app muestra un banner en las pantallas de cartones, motes y ajustes, y un anuncio a pantalla completa al empezar una partida nueva. Para mostrarlos y medirlos, Google puede tratar tu dirección IP, identificadores del dispositivo (incluido el de publicidad), datos técnicos e interacciones con los anuncios. En el Espacio Económico Europeo y el Reino Unido, antes del primer anuncio te mostramos un formulario de consentimiento de Google; puedes cambiar tu elección en Ajustes, en «Opciones de privacidad de los anuncios». Más información en la <a href="https://policies.google.com/privacy">política de Google</a>.</p>
+      <p><strong>RevenueCat (compra «Quitar anuncios»).</strong> El pago lo procesa App Store o Google Play. RevenueCat usa un identificador anónimo y los datos de la compra para confirmar si la tienes activa. Más información en la <a href="https://www.revenuecat.com/privacy">política de RevenueCat</a>.</p>
+      <p><strong>Ninguno de los dos recibe tus partidas, tus cartones ni tus motes.</strong></p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Eliminación de tus datos</h2>
+    <div class="card">
+      <p>Basta con desinstalar la app. Un jugador puede borrar los suyos eliminando los datos de la página en su navegador.</p>
+      <p>«Quitar anuncios» es un pago único, sin suscripción que cancelar.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Menores</h2>
+    <div class="card">
+      <p>La app está dirigida a los adultos que organizan la partida, no a menores de edad.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Cambios en esta política</h2>
+    <div class="card">
+      <p>Podemos actualizar esta política. La versión vigente estará siempre en esta misma dirección.</p>
+    </div>
+  </section>
+
+  <div class="contact-box">
+    <p>¿Tienes alguna duda?</p>
+    <a href="mailto:devlicius.online@gmail.com">devlicius.online@gmail.com</a>
+  </div>
+</div>
+
+<footer>© 2026 Cantabingo · Jonatan Ortega González · España</footer>
+
+</body>
+</html>
