@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Política de Privacidad — Planchao</title>
+  <link rel="icon" type="image/png" href="planchao/img/icon.png">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --accent: #2B3FA8;
+      --accent-light: #B9C6F5;
+      --header-bg: #17203D;
+      --bg: #F1F4FB;
+      --intro-bg: #DFE6FA;
+    }
+
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: #2c2c2c;
+      line-height: 1.7;
+    }
+
+    header {
+      background: var(--header-bg);
+      padding: 24px 32px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .logo-icon {
+      font-size: 28px;
+    }
+
+    .logo-text {
+      color: var(--accent-light);
+      font-size: 22px;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+
+    .logo-sub {
+      color: #aaa;
+      font-size: 13px;
+      margin-top: 2px;
+    }
+
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 40px 24px 80px;
+    }
+
+    .page-title {
+      font-size: 28px;
+      font-weight: 700;
+      color: #1e1e1e;
+      margin-bottom: 4px;
+    }
+
+    .updated {
+      font-size: 13px;
+      color: #999;
+      margin-bottom: 28px;
+      padding-bottom: 20px;
+      border-bottom: 2px solid var(--accent);
+      display: inline-block;
+    }
+
+    .intro-card {
+      background: var(--intro-bg);
+      border-left: 4px solid var(--accent);
+      border-radius: 10px;
+      padding: 20px 24px;
+      margin-bottom: 36px;
+      font-size: 15px;
+      color: #444;
+    }
+
+    .intro-card strong {
+      color: #1e1e1e;
+    }
+
+    section {
+      margin-bottom: 32px;
+    }
+
+    h2 {
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 12px;
+      padding: 22px 26px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+      font-size: 15px;
+      color: #444;
+    }
+
+    .card p { margin-bottom: 10px; }
+    .card p:last-child { margin-bottom: 0; }
+
+    .card p strong { color: #1e1e1e; }
+
+    .badge-none {
+      display: inline-block;
+      background: #e8f5e9;
+      color: #2e7d32;
+      font-weight: 700;
+      font-size: 13px;
+      padding: 3px 12px;
+      border-radius: 20px;
+      margin-bottom: 10px;
+    }
+
+    .permission-item {
+      display: flex;
+      gap: 12px;
+      padding: 12px 0;
+      border-bottom: 1px solid #f0f0f0;
+    }
+
+    .permission-item:first-child {
+      padding-top: 0;
+    }
+
+    .permission-item:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .permission-icon {
+      font-size: 20px;
+      flex-shrink: 0;
+      width: 28px;
+      text-align: center;
+    }
+
+    .permission-text strong {
+      display: block;
+      color: #1e1e1e;
+      font-size: 14px;
+      margin-bottom: 2px;
+    }
+
+    .permission-text span {
+      font-size: 13px;
+      color: #666;
+    }
+
+    .no-track {
+      background: #f0faf0;
+      border-radius: 8px;
+      padding: 14px 18px;
+      margin-top: 16px;
+      font-size: 13px;
+      color: #444;
+      border-left: 3px solid #4caf50;
+    }
+
+    .contact-box {
+      background: var(--header-bg);
+      border-radius: 12px;
+      padding: 28px;
+      text-align: center;
+      margin-top: 40px;
+    }
+
+    .contact-box p {
+      color: #aaa;
+      font-size: 14px;
+      margin-bottom: 8px;
+    }
+
+    .contact-box a {
+      color: var(--accent-light);
+      font-size: 16px;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .contact-box a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      padding: 24px;
+      font-size: 12px;
+      color: #aaa;
+      background: var(--header-bg);
+    }
+
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    @media (max-width: 600px) {
+      .container { padding: 24px 16px 60px; }
+      .page-title { font-size: 22px; }
+      header { padding: 16px 20px; }
+    }
+  
+    .card ul { padding-left: 20px; margin-bottom: 10px; }
+    .card li { margin-bottom: 8px; }
+    .lang-switch { margin-left: auto; font-size: 14px; }
+    .lang-switch a { color: var(--accent-light); padding: 6px; }
+    .lang-switch a[aria-current] { color: #fff; font-weight: 700; }
+    .contact-box p a { font-size: 14px; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo-icon">👕</div>
+  <div>
+    <div class="logo-text">Planchao</div>
+    <div class="logo-sub" id="sub">Política de Privacidad</div>
+  </div>
+  <nav class="lang-switch" aria-label="Idioma / Language"><a href="?lang=es" lang="es">Español</a> <a href="?lang=en" lang="en">English</a></nav>
+</header>
+
+<div class="container" lang="es" data-lang="es">
+  <h1 class="page-title">Política de Privacidad</h1>
+  <span class="updated">Última actualización: diciembre de 2026</span>
+
+  <div class="intro-card">Planchao prepara las fotos de lo que quieres vender y te escribe el anuncio. Para hacerlo, las fotos <strong>se envían a servidores externos y a un servicio de inteligencia artificial</strong>, siempre con tu permiso previo. No necesitas cuenta y no guardamos tus fotos en nuestros servidores. La app se financia con anuncios y una suscripción opcional.</div>
+
+  <section>
+    <h2>Responsable</h2>
+    <div class="card">
+      <p>Jonatan Ortega González (Dev-licius), España. Contacto: <a href="mailto:devlicius.online@gmail.com">devlicius.online@gmail.com</a>.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Tus fotos y la inteligencia artificial</h2>
+    <div class="card">
+      <p>Cuando preparas un anuncio, la app envía cifradas <strong>las fotos que has elegido, la pista que hayas escrito y el idioma de la app</strong>.</p>
+      <p><strong>Cloudflare (nuestro servidor).</strong> Recibe las fotos, les quita el fondo y te devuelve el resultado. Planchao no las guarda ni registra su contenido. Más información en su <a href="https://www.cloudflare.com/privacypolicy/">política de privacidad</a>.</p>
+      <p><strong>Anthropic (inteligencia artificial).</strong> Recibe hasta cinco fotos en pequeño y tu pista para escribir el título, la descripción y el precio orientativo. Puede conservarlas durante un tiempo limitado, por ejemplo por seguridad, según sus propias condiciones. Más información en su <a href="https://www.anthropic.com/legal/privacy">política de privacidad</a>.</p>
+      <p>La app te pide permiso antes del primer envío y puedes retirarlo en Ajustes. Sin él puedes seguir usando la app: las fotos se aclaran en tu móvil, sin quitar el fondo, y el texto lo escribes tú.</p>
+      <p><strong>Evita que en las fotos salgan personas, documentos u otros datos privados.</strong></p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Identificador y límite de uso</h2>
+    <div class="card">
+      <p>La app crea un identificador aleatorio y lo envía con cada petición. Con él contamos los anuncios que preparas cada mes, los que ganas viendo vídeos y si tienes la suscripción. No contiene tu nombre. En iPhone puede conservarse aunque desinstales la app.</p>
+      <p>Borramos los recuentos cuando han pasado dos meses como máximo desde el final del mes al que corresponden. Cloudflare recibe además tu dirección IP, que usamos solo para frenar abusos, sin guardarla.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Lo que se queda en tu móvil</h2>
+    <div class="card">
+      <p>Tus borradores, con las fotos originales y las preparadas, y tus ajustes se guardan solo en tu dispositivo. Se borran al eliminar el borrador o desinstalar la app. Solo salen de él cuando tú los compartes.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Anuncios y suscripción</h2>
+    <div class="card">
+      <p><strong>Google AdMob (anuncios).</strong> La app muestra un banner, anuncios a pantalla completa y vídeos con recompensa que tú decides ver. AdMob puede tratar el identificador de publicidad, la dirección IP y la ubicación aproximada que se deduce de ella, tu interacción con los anuncios y datos técnicos. Para sumarte la recompensa recibe también el identificador aleatorio de la app. Tus fotos y tus textos nunca se envían a AdMob. En el Espacio Económico Europeo, el Reino Unido y Suiza te pedimos antes tu consentimiento, y puedes cambiarlo en Ajustes. Más información en <a href="https://policies.google.com/technologies/partner-sites">cómo usa Google los datos</a>.</p>
+      <p><strong>RevenueCat (suscripción).</strong> Gestiona el estado de la suscripción con el identificador aleatorio y el historial de compra. El pago lo hace tu cuenta de App Store o Google Play: nosotros no recibimos los datos de tu tarjeta. Más información en su <a href="https://www.revenuecat.com/privacy">política de privacidad</a>.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Para qué y con qué base legal</h2>
+    <div class="card">
+      <ul><li><strong>Preparar tu anuncio:</strong> tu consentimiento.</li><li><strong>Gestionar la suscripción:</strong> la ejecución del contrato.</li><li><strong>Anuncios:</strong> tu consentimiento donde la ley lo exige.</li><li><strong>Contar el uso y evitar abusos:</strong> nuestro interés legítimo en mantener el servicio.</li></ul>
+      <p>No vendemos tus fotos ni las usamos para publicidad.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Transferencias internacionales</h2>
+    <div class="card">
+      <p>Cloudflare, Anthropic, Google y RevenueCat pueden tratar datos en Estados Unidos y en otros países fuera del Espacio Económico Europeo, con las garantías previstas en sus condiciones de tratamiento de datos.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Tus derechos</h2>
+    <div class="card">
+      <p>Puedes pedir acceso, rectificación, supresión, limitación, oposición o portabilidad de tus datos, y retirar tu consentimiento en cualquier momento, escribiendo a <a href="mailto:devlicius.online@gmail.com">devlicius.online@gmail.com</a>. Como no hay cuentas ni guardamos tus fotos, normalmente no tendremos datos que podamos relacionar contigo.</p>
+      <p>También puedes reclamar ante la <a href="https://www.aepd.es">Agencia Española de Protección de Datos</a>.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Menores</h2>
+    <div class="card">
+      <p>Planchao está dirigida a mayores de 18 años. Si crees que un menor nos ha facilitado algún dato, escríbenos y lo eliminaremos.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Eliminar tus datos</h2>
+    <div class="card">
+      <p>Desinstala la app para borrar los borradores y las fotos que guarda en tu móvil. <strong>Desinstalarla no cancela la suscripción</strong>: hazlo desde tu cuenta de App Store o Google Play.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Cambios en esta política</h2>
+    <div class="card">
+      <p>Publicaremos la versión vigente en esta misma dirección, con su fecha. Si cambia de forma importante lo que hacemos con tus fotos, te lo diremos en la app.</p>
+    </div>
+  </section>
+
+  <div class="contact-box">
+    <p>¿Tienes alguna duda?</p>
+    <a href="mailto:devlicius.online@gmail.com">devlicius.online@gmail.com</a>
+    <p style="margin-top:14px">También puedes consultar los <a href="planchao-terminos.html?lang=es">Términos de Uso</a>.</p>
+  </div>
+</div>
+
+<div class="container" lang="en" data-lang="en" hidden>
+  <h1 class="page-title">Privacy Policy</h1>
+  <span class="updated">Last updated: December 2026</span>
+
+  <div class="intro-card">Planchao prepares photos of what you want to sell and writes the listing for you. To do that, your photos <strong>are sent to external servers and to an artificial intelligence service</strong>, always with your prior permission. You don't need an account and we don't store your photos on our servers. The app is funded by ads and an optional subscription.</div>
+
+  <section>
+    <h2>Data controller</h2>
+    <div class="card">
+      <p>Jonatan Ortega González (Dev-licius), Spain. Contact: <a href="mailto:devlicius.online@gmail.com">devlicius.online@gmail.com</a>.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Your photos and artificial intelligence</h2>
+    <div class="card">
+      <p>When you prepare a listing, the app sends, encrypted, <strong>the photos you chose, any hint you typed and the app language</strong>.</p>
+      <p><strong>Cloudflare (our server).</strong> It receives the photos, removes the background and returns the result. Planchao does not store them or log their content. See its <a href="https://www.cloudflare.com/privacypolicy/">privacy policy</a>.</p>
+      <p><strong>Anthropic (artificial intelligence).</strong> It receives up to five small copies of the photos and your hint to write the title, the description and an estimated price. It may keep them for a limited time, for example for safety reasons, under its own terms. See its <a href="https://www.anthropic.com/legal/privacy">privacy policy</a>.</p>
+      <p>The app asks for permission before anything is sent, and you can withdraw it in Settings. Without it you can still use the app: photos are brightened on your phone, keeping their background, and you write the text.</p>
+      <p><strong>Avoid photos that show people, documents or other private details.</strong></p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Identifier and usage limits</h2>
+    <div class="card">
+      <p>The app creates a random identifier and sends it with each request. We use it to count the listings you prepare each month, those you earn by watching videos, and whether you have the subscription. It does not contain your name. On iPhone it may persist after you uninstall the app.</p>
+      <p>We delete the counts no later than two months after the end of the month they refer to. Cloudflare also receives your IP address, which we use only to prevent abuse and do not store.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>What stays on your phone</h2>
+    <div class="card">
+      <p>Your drafts, including original and prepared photos, and your settings are stored only on your device. They are deleted when you delete the draft or uninstall the app. They only leave your phone when you share them.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Ads and subscription</h2>
+    <div class="card">
+      <p><strong>Google AdMob (ads).</strong> The app shows a banner, full-screen ads and rewarded videos that you choose to watch. AdMob may process the advertising identifier, the IP address and the approximate location derived from it, your interaction with ads and technical data. To credit your reward it also receives the app's random identifier. Your photos and texts are never sent to AdMob. In the European Economic Area, the United Kingdom and Switzerland we ask for your consent first, and you can change it in Settings. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses data</a>.</p>
+      <p><strong>RevenueCat (subscription).</strong> It manages the subscription status using the random identifier and the purchase history. Payment is made through your App Store or Google Play account: we never receive your card details. See its <a href="https://www.revenuecat.com/privacy">privacy policy</a>.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Purposes and legal basis</h2>
+    <div class="card">
+      <ul><li><strong>Preparing your listing:</strong> your consent.</li><li><strong>Managing the subscription:</strong> performance of the contract.</li><li><strong>Ads:</strong> your consent where the law requires it.</li><li><strong>Counting usage and preventing abuse:</strong> our legitimate interest in keeping the service running.</li></ul>
+      <p>We don't sell your photos or use them for advertising.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>International transfers</h2>
+    <div class="card">
+      <p>Cloudflare, Anthropic, Google and RevenueCat may process data in the United States and other countries outside the European Economic Area, under the safeguards set out in their data processing terms.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Your rights</h2>
+    <div class="card">
+      <p>You can request access, rectification, erasure, restriction, objection or portability of your data, and withdraw your consent at any time, by writing to <a href="mailto:devlicius.online@gmail.com">devlicius.online@gmail.com</a>. As there are no accounts and we don't store your photos, we will usually hold no data that we can link to you.</p>
+      <p>You can also lodge a complaint with your data protection authority; in Spain, the <a href="https://www.aepd.es">Agencia Española de Protección de Datos</a>.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Children</h2>
+    <div class="card">
+      <p>Planchao is intended for people aged 18 and over. If you believe a minor has given us any data, write to us and we will delete it.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Deleting your data</h2>
+    <div class="card">
+      <p>Uninstall the app to delete the drafts and photos it stores on your phone. <strong>Uninstalling does not cancel the subscription</strong>: do that from your App Store or Google Play account.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Changes to this policy</h2>
+    <div class="card">
+      <p>We will publish the current version at this same address, with its date. If what we do with your photos changes significantly, we will tell you in the app.</p>
+    </div>
+  </section>
+
+  <div class="contact-box">
+    <p>Any questions?</p>
+    <a href="mailto:devlicius.online@gmail.com">devlicius.online@gmail.com</a>
+    <p style="margin-top:14px">You can also read the <a href="planchao-terminos.html?lang=en">Terms of Use</a>.</p>
+  </div>
+</div>
+
+<footer>© 2026 Planchao · Jonatan Ortega González · España</footer>
+
+<script>
+  // Mismo criterio que la web de la app: ?lang manda; si no, el idioma del navegador.
+  const asked = new URLSearchParams(location.search).get('lang');
+  const lang = ['es', 'en'].includes(asked) ? asked : (['es', 'ca', 'eu', 'gl'].includes((navigator.language || 'es').slice(0, 2)) ? 'es' : 'en');
+  document.documentElement.lang = lang;
+  document.querySelectorAll('[data-lang]').forEach(el => { el.hidden = el.dataset.lang !== lang; });
+  const title = document.querySelector('[data-lang="' + lang + '"] h1').textContent;
+  document.getElementById('sub').textContent = title;
+  document.title = title + ' — Planchao';
+  document.querySelector('.lang-switch [lang="' + lang + '"]').setAttribute('aria-current', 'true');
+</script>
+</body>
+</html>
